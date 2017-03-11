@@ -9,6 +9,13 @@ Latest library version: **1.9.2** (see [Release Notes](https://github.com/andrew
 * [Algorithms benchmark](https://github.com/andrewssobral/bgslibrary/wiki/Algorithms-benchmark)
 * [Which algorithms really matter?](https://github.com/andrewssobral/bgslibrary/wiki/Which-algorithms-really-matter%3F)
 * [Library architecture](https://github.com/andrewssobral/bgslibrary/wiki/Library-architecture)
+
+* Installation instructions
+
+* * [Windows installation]()
+
+* * [Ubuntu / OS X installation]()
+
 * Graphical User Interface:
 
 *  * [MFC (Microsoft Foundation Class)](https://github.com/andrewssobral/bgslibrary/wiki/Graphical-User-Interface:-MFC)
