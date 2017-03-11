@@ -1,8 +1,4 @@
 
-
-List of the algorithms available in BGSLibrary
-----------------------------------------------
-
 |<sub>Type                       </sub>|<sub>Algorithm name <br/>(click to see the source code)                              </sub>|<sub>                   Author(s)                          </sub>|<sub> Contributor(s) </sub>|<sub> License        </sub>|
 |--------------------------------------|-------------------------------------------------------|:--------------------------------------------------------------:|:-------------------------:|:-------------------------:|
 |<sub>**Basic:**                 </sub>|                                                       |                                                                |                           |                           |
