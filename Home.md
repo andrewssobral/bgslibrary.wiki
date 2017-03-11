@@ -39,7 +39,7 @@ Download PDF:
 Some references
 ---------------
 
-Some algorithms of the BGSLibrary were used successfully in my following papers: 
+Some algorithms of the BGSLibrary were used successfully in the following papers: 
 
 * (2014) Sobral, Andrews; Vacavant, Antoine. A comprehensive review of background subtraction algorithms evaluated with synthetic and real videos. Computer Vision and Image Understanding (CVIU), 2014. ([Online](http://dx.doi.org/10.1016/j.cviu.2013.12.005)) ([PDF](http://www.researchgate.net/publication/259340906_A_comprehensive_review_of_background_subtraction_algorithms_evaluated_with_synthetic_and_real_videos))
 
