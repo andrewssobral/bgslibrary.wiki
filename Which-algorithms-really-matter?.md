@@ -1,5 +1,3 @@
-Are you in doubt about which algorithm to choose?
--------------------------------------------------
 
 Frequently, the question arises that given a problem, what is the best algorithm to choose? Unfortunately there is no exact answer, the performance of each algorithm may vary due to application and environment. However, the following resources are available to help you in this challenge:
 
