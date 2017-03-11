@@ -2,7 +2,7 @@ First you need to download the latest project source code by:
 ```
 git clone https://github.com/andrewssobral/bgslibrary.git
 ```
-Now, copy the **package_bgs** directory to your project folder and create an empty **config** folder (the bgslibrary use it to store the xml configuration files).
+Now, copy the **package_bgs** directory in your project folder and create an empty **config** folder (the bgslibrary use it to store the xml configuration files).
 
 Please see the Demo.cpp file at:
 https://github.com/andrewssobral/bgslibrary/blob/master/Demo.cpp
