@@ -1,4 +1,3 @@
-## How to build BGSLibrary with OpenCV 3.1.0 and Visual Studio 2015 from CMAKE.
 
 ### Dependencies
 * OpenCV 3.x
