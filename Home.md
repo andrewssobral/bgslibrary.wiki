@@ -12,7 +12,7 @@ Latest library version: **1.9.2** (see [Release Notes](https://github.com/andrew
 
 * Installation instructions
 
-* * [Windows installation]()
+* * [Windows installation](https://github.com/andrewssobral/bgslibrary/wiki/Installation-instructions---Windows)
 
 * * [Ubuntu / OS X installation]()
 
