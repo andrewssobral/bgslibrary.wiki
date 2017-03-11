@@ -1,8 +1,22 @@
 Welcome to the bgslibrary wiki!
 ---
 
-The **bgslibrary** was developed by [Andrews Sobral](http://andrewssobral.wixsite.com/home) and provides an easy-to-use C++ framework based on [OpenCV](http://www.opencv.org/) to perform foreground-background separation in videos. The bgslibrary compiles under Linux, Mac OS X and Windows. Currently the library contains **37** algorithms. The source code is available under GNU GPLv3 license, the library is free and open source for academic purposes. 
+The **bgslibrary** was developed by [Andrews Sobral](http://andrewssobral.wixsite.com/home) and provides an easy-to-use C++ framework based on [OpenCV](http://www.opencv.org/) to perform foreground-background separation in videos. The bgslibrary compiles under Windows, Linux, and Mac OS X. Currently the library contains **37** algorithms. The source code is available under [GNU GPLv3 license](https://www.gnu.org/licenses/gpl-3.0.en.html), the library is free and open source for academic purposes. 
 
+* [List of available algorithms](https://github.com/andrewssobral/bgslibrary/wiki/List-of-available-algorithms)
+* [Algorithms benchmark](https://github.com/andrewssobral/bgslibrary/wiki/Algorithms-benchmark)
+* [Which algorithms really matter?](https://github.com/andrewssobral/bgslibrary/wiki/Which-algorithms-really-matter%3F)
+* [Library architecture](https://github.com/andrewssobral/bgslibrary/wiki/Library-architecture)
+* Graphical User Interface:
+
+*  * [MFC (Microsoft Foundation Class)](https://github.com/andrewssobral/bgslibrary/wiki/Graphical-User-Interface:-MFC)
+*  * [Java](https://github.com/andrewssobral/bgslibrary/wiki/Graphical-User-Interface:-Java)
+
+* [Docker images](https://github.com/andrewssobral/bgslibrary/wiki/Docker-images)
+* [How to integrate BGSLibrary in your own CPP code](https://github.com/andrewssobral/bgslibrary/wiki/How-to-integrate-BGSLibrary-in-your-own-CPP-code)
+* [How to contribute](https://github.com/andrewssobral/bgslibrary/wiki/How-to-contribute)
+* [List of collaborators](https://github.com/andrewssobral/bgslibrary/wiki/List-of-collaborators)
+* [Release notes](https://github.com/andrewssobral/bgslibrary/wiki/Release-notes)
 
 Citation
 --------
