@@ -1,4 +1,3 @@
-## How to build BGSLibrary with OpenCV 2.4.10 and Visual Studio 2013 from CMAKE
 
 ### Dependencies
 * OpenCV 2.4.x
