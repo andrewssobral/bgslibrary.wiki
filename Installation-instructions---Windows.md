@@ -1,0 +1,22 @@
+## Windows installation
+
+### Requirements
+* OpenCV 2.x or 3.x
+* Visual Studio 2013 or 2015
+* CMake 3.4 or higher
+
+### Configuring and building BGSLibrary
+
+* [BGSLibrary with OpenCV 2.4.x and Visual Studio 2013 from CMAKE (Recommended)](https://github.com/andrewssobral/bgslibrary/wiki/Compiling-BGSLibrary-with-OpenCV-2.4.x-and-Visual-Studio-2013-from-CMAKE)
+
+* [BGSLibrary with OpenCV 3.1.0 and Visual Studio 2015 from CMAKE (Recommended)](https://github.com/andrewssobral/bgslibrary/wiki/Compiling-BGSLibrary-with-OpenCV-3.x-and-Visual-Studio-2015-from-CMAKE)
+
+* [BGSLibrary with Visual Studio 2010 and Opencv 2.4.x (Manually)](https://github.com/andrewssobral/bgslibrary/wiki/Compiling-BGSLibrary-with-Visual-Studio-2010-and-Opencv-2.4.x)
+
+### Prebuilt binaries
+
+Prebuilt binaries can be downloaded from the latest build for the following configurations:
+
+* [MFC GUI](https://github.com/andrewssobral/bgslibrary/wiki/Graphical-User-Interface:-MFC)
+
+* [Java GUI](https://github.com/andrewssobral/bgslibrary/wiki/Graphical-User-Interface:-Java)
