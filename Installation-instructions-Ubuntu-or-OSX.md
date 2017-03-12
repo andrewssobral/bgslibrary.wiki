@@ -1,4 +1,3 @@
-
 ### Step-by-step Instructions
 
 ```
@@ -24,3 +23,5 @@ chmod +x *.sh
 ./run_demo.sh
 ./run_demo2.sh
 ```
+
+<p align="center"><img src="https://sites.google.com/site/andrewssobral/bgslibrary_ubuntu.png" border="0" /></p>
