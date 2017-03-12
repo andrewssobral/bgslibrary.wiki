@@ -1,5 +1,5 @@
 
-Frequently, the main question is: what is the best algorithm to choose? Unfortunately there is no exact response. The performance of each algorithm may vary due to the application and scene/environment. However, the following resources are available to help you in this big challenge:
+Frequently, the main question is: what is the best algorithm to choose? Unfortunately there is no an exact response. The performance of each algorithm may vary due to the application and scene/environment. However, the following resources are available to help you in this big challenge:
 
 * [A comprehensive review of background subtraction algorithms evaluated with synthetic and real videos](https://www.researchgate.net/publication/259340906_A_comprehensive_review_of_background_subtraction_algorithms_evaluated_with_synthetic_and_real_videos) (by Andrews Sobral and Antoine Vacavant)
 * [Background Subtraction - A Survey](https://sites.google.com/site/thierrybouwmans/recherche---background-subtraction---survey) and [Background Subtraction Website](https://sites.google.com/site/backgroundsubtraction/overview) (by Thierry Bouwmans)
