@@ -7,16 +7,16 @@ List of the algorithms available in BGSLibrary
 |<sub>Type                       </sub>|<sub>Algorithm name <br/>(click to see the source code)                              </sub>|<sub>                   Author(s)                          </sub>|<sub> Contributor(s) </sub>|<sub> License        </sub>|
 |--------------------------------------|-------------------------------------------------------|:--------------------------------------------------------------:|:-------------------------:|:-------------------------:|
 |<sub>**Basic:**                 </sub>|                                                       |                                                                |                           |                           |
-|                                      |<sub>[Static Frame Difference](https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/StaticFrameDifferenceBGS.cpp)                     </sub>|<sub> -                                                   </sub>|<sub>        -       </sub>|<sub>Free</sub>            |
-|                                      |<sub>[Frame Difference](https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/FrameDifferenceBGS.cpp)                            </sub>|<sub> -                                                   </sub>|<sub>        -       </sub>|<sub>Free</sub>            |
-|                                      |<sub>[Weighted Moving Mean](https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/WeightedMovingMeanBGS.cpp)                        </sub>|<sub> -                                                   </sub>|<sub>        -       </sub>|<sub>Free</sub>            |
-|                                      |<sub>[Weighted Moving Variance](https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/WeightedMovingVarianceBGS.cpp)                    </sub>|<sub> -                                                   </sub>|<sub>        -       </sub>|<sub>Free</sub>            |
-|                                      |<sub>[Adaptive Background Learning](https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/AdaptiveBackgroundLearning.cpp)                </sub>|<sub> -                                                   </sub>|<sub>        -       </sub>|<sub>Free</sub>            |
-|                                      |<sub>[Adaptive-Selective Background Learning](https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/AdaptiveSelectiveBackgroundLearning.cpp)      </sub>|<sub> -                                                   </sub>|<sub>        -       </sub>|<sub>Free</sub>            |
-|                                      |<sub>[Temporal Mean](https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/dp/DPMeanBGS.cpp)                               </sub>|<sub> -                                                   </sub>|<sub>        1       </sub>|<sub>GPLv3</sub>           |
-|                                      |<sub>[Adaptive Median](https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/dp/DPAdaptiveMedianBGS.cpp)                             </sub>|<sub>[McFarlane and Schofield (1995)](http://link.springer.com/article/10.1007%2FBF01215814)                      </sub>|<sub>        1       </sub>|<sub>GPLv3</sub>           |
-|                                      |<sub>[Temporal Median](https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/dp/DPPratiMediodBGS.cpp)                             </sub>|<sub>[Cucchiara et al. (2003)](http://ieeexplore.ieee.org/xpl/freeabs_all.jsp?arnumber=957036) and [Calderara et al. (2006)](http://dl.acm.org/citation.cfm?id=1178814) </sub>|<sub>        1       </sub>|<sub>GPLv3</sub>           |
-|                                      |<sub>[Sigma-Delta](https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/bl/SigmaDeltaBGS.cpp)                                 </sub>|<sub>[Manzanera and Richefeu (2004)](http://dl.acm.org/citation.cfm?id=1222999)                       </sub>|<sub>       11       </sub>|<sub>GPLv3</sub>           |
+|                                      |<sub>[Static Frame Difference][10]                     </sub>|<sub> -                                                   </sub>|<sub>        -       </sub>|<sub>Free</sub>            |
+|                                      |<sub>[Frame Difference][20]                            </sub>|<sub> -                                                   </sub>|<sub>        -       </sub>|<sub>Free</sub>            |
+|                                      |<sub>[Weighted Moving Mean][30]                        </sub>|<sub> -                                                   </sub>|<sub>        -       </sub>|<sub>Free</sub>            |
+|                                      |<sub>[Weighted Moving Variance][40]                    </sub>|<sub> -                                                   </sub>|<sub>        -       </sub>|<sub>Free</sub>            |
+|                                      |<sub>[Adaptive Background Learning][50]                </sub>|<sub> -                                                   </sub>|<sub>        -       </sub>|<sub>Free</sub>            |
+|                                      |<sub>[Adaptive-Selective Background Learning][60]      </sub>|<sub> -                                                   </sub>|<sub>        -       </sub>|<sub>Free</sub>            |
+|                                      |<sub>[Temporal Mean][70]                               </sub>|<sub> -                                                   </sub>|<sub>        1       </sub>|<sub>GPLv3</sub>           |
+|                                      |<sub>[Adaptive Median][80]                             </sub>|<sub>[McFarlane and Schofield (1995)][81]                      </sub>|<sub>        1       </sub>|<sub>GPLv3</sub>           |
+|                                      |<sub>[Temporal Median][90]                             </sub>|<sub>[Cucchiara et al. (2003)][91] and [Calderara et al. (2006)][92] </sub>|<sub>        1       </sub>|<sub>GPLv3</sub>           |
+|                                      |<sub>[Sigma-Delta][100]                                 </sub>|<sub>[Manzanera and Richefeu (2004)][101]                       </sub>|<sub>       11       </sub>|<sub>GPLv3</sub>           |
 |                                      |                                                       |                                                                |                           |                           |
 |<sub>**Fuzzy:**                 </sub>|                                                       |                                                                |                           |                           |
 |                                      |<sub>[Fuzzy Sugeno Integral](https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/tb/FuzzySugenoIntegral.cpp)                       </sub>|<sub>[Hongxun Zhang and De Xu (2006)](http://www.springerlink.com/content/m73165175218731l/)                       </sub>|<sub>        2       </sub>|<sub>GPLv3</sub>           |
@@ -77,3 +77,18 @@ List of the algorithms available in BGSLibrary
 * <sub>(10) thanks to [SeungJong Noh](http://www.informatik.uni-trier.de/~ley/pers/hd/n/Noh:SeungJong).</sub>
 * <sub>(11) thanks to [Benjamin Laugraud](http://www.montefiore.ulg.ac.be/~blaugraud/index.php).</sub>
 * <sub>(12) thanks to [Pierre-Luc St-Charles](http://scholar.google.ca/citations?user=30mr9vYAAAAJ&hl=en).</sub>
+
+[10]:https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/StaticFrameDifferenceBGS.cpp
+[20]:https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/FrameDifferenceBGS.cpp
+[30]:https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/WeightedMovingMeanBGS.cpp
+[40]:https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/WeightedMovingVarianceBGS.cpp
+[50]:https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/AdaptiveBackgroundLearning.cpp
+[60]:https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/AdaptiveSelectiveBackgroundLearning.cpp
+[70]:https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/dp/DPMeanBGS.cpp
+[80]:https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/dp/DPAdaptiveMedianBGS.cpp
+[81]:http://link.springer.com/article/10.1007%2FBF01215814
+[90]:https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/dp/DPPratiMediodBGS.cpp
+[91]:http://ieeexplore.ieee.org/xpl/freeabs_all.jsp?arnumber=957036
+[92]:http://dl.acm.org/citation.cfm?id=1178814
+[100]:https://github.com/andrewssobral/bgslibrary/blob/master/package_bgs/bl/SigmaDeltaBGS.cpp
+[101]:http://dl.acm.org/citation.cfm?id=1222999
