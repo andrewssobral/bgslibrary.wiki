@@ -7,5 +7,21 @@ https://hub.docker.com/r/andrewssobral/bgslibrary_opencv2/
 * **Ubuntu 16.04 + VNC + OpenCV 3.1.0 (+ contrib) + Python 2.7 + BGSLibrary (opencv3 branch)**
 https://hub.docker.com/r/andrewssobral/bgslibrary_opencv3/
 
+#### How to run
+
+* Pull the latest image: ``` docker pull andrewssobral/bgslibrary_opencv3 ```
+
+* Start the container: ``` docker run -it -p 5901:5901 andrewssobral/bgslibrary_opencv3 bash ```
+
+* Start VNC: ``` /usr/bin/vncserver :1 -geometry 1280x800 -depth 24 && tail -f /root/.vnc/*:1.log ```
+
+* VNC password: **password**
+
+* Note: if you want to kill VNC: ``` vncserver -kill :1 ```
+
+Enjoy it! ;-)
+
+
+
 <p align="center"><img src="https://sites.google.com/site/andrewssobral/bgslibrary_opencv3_docker.png?width=640" border="0" /></p>
 
