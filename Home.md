@@ -14,7 +14,7 @@ Latest library version: **1.9.2** (see [Release Notes](https://github.com/andrew
 
 * * [Windows installation](https://github.com/andrewssobral/bgslibrary/wiki/Installation-instructions---Windows)
 
-* * [Ubuntu / OS X installation]()
+* * [Ubuntu / OS X installation](https://github.com/andrewssobral/bgslibrary/wiki/Installation-instructions-Ubuntu-or-OSX)
 
 * Graphical User Interface:
 
