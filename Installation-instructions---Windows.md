@@ -17,7 +17,7 @@
 
 Prebuilt binaries can be downloaded from the latest build for the following configurations:
 
-* [QT GUI](https://github.com/andrewssobral/bgslibrary/wiki/Graphical-User-Interface:-QT)
+* [QT GUI](https://github.com/andrewssobral/bgslibrary/wiki/Graphical-User-Interface:-QT) ***(NEW)***
 
 * [MFC GUI](https://github.com/andrewssobral/bgslibrary/wiki/Graphical-User-Interface:-MFC)
 
