@@ -18,7 +18,8 @@ Latest library version: **1.9.2** (see [Release Notes](https://github.com/andrew
 
 * Graphical User Interface:
 
-*  * [C++ MFC (Microsoft Foundation Class)](https://github.com/andrewssobral/bgslibrary/wiki/Graphical-User-Interface:-MFC)
+*  * [C++ QT](https://github.com/andrewssobral/bgslibrary/wiki/Graphical-User-Interface:-QT) ***(NEW)***
+*  * [C++ MFC](https://github.com/andrewssobral/bgslibrary/wiki/Graphical-User-Interface:-MFC)
 *  * [Java](https://github.com/andrewssobral/bgslibrary/wiki/Graphical-User-Interface:-Java)
 
 * [Docker images](https://github.com/andrewssobral/bgslibrary/wiki/Docker-images)
