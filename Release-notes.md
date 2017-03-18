@@ -1,3 +1,5 @@
+* Version 2.0.0: 
+New release! Added a new platform-independent GUI based on Qt. New Python and MATLAB wrappers. New API and added three new algorithms: PAWCS, TwoPoints and ViBe. 
 
 * Version 1.9.2:
 Added SuBSENSE and LOBSTER algorithms of Pierre-Luc et al. (2014).
