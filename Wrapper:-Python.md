@@ -54,7 +54,7 @@ python Demo.py
 
 * * Unsolved issue (Not compatible with OpenCV 3) 
 
-* **fatal error: 'numpy/ndarrayobject.h' file not found**
+* **fatal error: 'numpy/ndarrayobject.h' file not found** or **error: no member named 'refcount' in 'cv::Mat'**
 
 * * Solution 1: 
 ```
