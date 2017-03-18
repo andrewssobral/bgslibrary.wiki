@@ -50,11 +50,11 @@ python Demo.py
 
 ### Known Issues
 
-* **error: variable type 'NumpyAllocator' is an abstract class**
+* **error: variable type 'NumpyAllocator' is an abstract class** or **error: no member named 'refcount' in 'cv::Mat'**
 
 * * Unsolved issue (Not compatible with OpenCV 3) 
 
-* **fatal error: 'numpy/ndarrayobject.h' file not found** or **error: no member named 'refcount' in 'cv::Mat'**
+* **fatal error: 'numpy/ndarrayobject.h' file not found**
 
 * * Solution 1: 
 ```
