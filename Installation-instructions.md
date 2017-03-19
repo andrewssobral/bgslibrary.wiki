@@ -2,6 +2,6 @@ For Windows users, a demo project for Visual Studio 2010/2013 is provided. An ex
 
 Step-by-step Instructions:
 
-* [Windows installation]()
+* [Windows installation](https://github.com/andrewssobral/bgslibrary/wiki/Installation-instructions---Windows)
 
-* [Ubuntu / OS X installation]()
+* [Ubuntu / OS X installation](https://github.com/andrewssobral/bgslibrary/wiki/Installation-instructions-Ubuntu-or-OSX)
