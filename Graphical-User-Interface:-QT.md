@@ -16,6 +16,12 @@
 
 * * Qt 5 library (Tested with Qt 5.6.2)
 
+* Installing dependencies on Mac OS X:
+```
+brew install opencv3 --with-ffmpeg --with-qt5 --HEAD
+brew link --overwrite --dry-run opencv3
+```
+
 * Step-by-step Instructions
 ```
 git clone https://github.com/andrewssobral/bgslibrary.git
