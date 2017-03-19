@@ -2,8 +2,8 @@
 [![Release](https://img.shields.io/badge/Release-v2.0.0-blue.svg)]() [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](http://www.gnu.org/licenses/gpl-3.0) [![Platform: Windows, Linux, OS X](https://img.shields.io/badge/Platform-Windows%2C%20Linux%2C%20OS%20X-lightgrey.svg)]() [![Wrapper: Python, MATLAB](https://img.shields.io/badge/Wrapper-Python%2C%20MATLAB-yellow.svg)]()
 
 ## Build status
-| System | Status | Python wrapper | MATLAB wrapper |
-| --- | --- | --- | --- |
-| Windows | [![Build Status](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)]() | [![Build Status](https://img.shields.io/badge/build-not%20tested-lightgrey.svg)]() | [![Build Status](https://img.shields.io/badge/R2015b%20x64-passing-brightgreen.svg)]() |
-| Linux | [![Build Status](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)]() | [![Build Status](https://img.shields.io/badge/python-2.7%20passing-brightgreen.svg)]() | [![Build Status](https://img.shields.io/badge/build-not%20tested-lightgrey.svg)]() |
-| OS X | [![Build Status](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)]() | [![Build Status](https://img.shields.io/badge/build-not%20tested-lightgrey.svg)]() | [![Build Status](https://img.shields.io/badge/build-not%20tested-lightgrey.svg)]() |
+| System | Status | Qt GUI | Python wrapper | MATLAB wrapper |
+| --- | --- | --- | --- | --- |
+| Windows | [![Build Status](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)]() | [![Build Status](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)]() | [![Build Status](https://img.shields.io/badge/build-not%20tested-lightgrey.svg)]() | [![Build Status](https://img.shields.io/badge/R2015b%20x64-passing-brightgreen.svg)]() |
+| Linux | [![Build Status](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)]() | [![Build Status](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)]() | [![Build Status](https://img.shields.io/badge/python-2.7%20passing-brightgreen.svg)]() | [![Build Status](https://img.shields.io/badge/build-not%20tested-lightgrey.svg)]() |
+| OS X | [![Build Status](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)]() | [![Build Status](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)]() | [![Build Status](https://img.shields.io/badge/build-not%20tested-lightgrey.svg)]() | [![Build Status](https://img.shields.io/badge/build-not%20tested-lightgrey.svg)]() |
