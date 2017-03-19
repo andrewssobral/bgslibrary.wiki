@@ -4,6 +4,8 @@
 ## Build status
 [![Release](https://img.shields.io/badge/Release-v2.0.0-blue.svg)]()
 
+[![OpenCV2](https://img.shields.io/badge/OpenCV%202.x-passing-brightgreen.svg)]() [![OpenCV3](https://img.shields.io/badge/OpenCV%203.x-passing-brightgreen.svg)]()
+
 | System | Status | Qt GUI | Python wrapper | MATLAB wrapper |
 | --- | --- | --- | --- | --- |
 | Windows | [![Build Status](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)]() | [![Build Status](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)]() | [![Build Status](https://img.shields.io/badge/build-not%20tested-lightgrey.svg)]() | [![Build Status](https://img.shields.io/badge/R2015b%20x64-passing-brightgreen.svg)]() |
