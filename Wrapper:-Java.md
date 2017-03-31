@@ -1,6 +1,12 @@
 ### For Windows users
+* Requirements:
 
-* Running CMAKE with Visual Studio 2015 and OpenCV 3.2.0 (x64)
+* * CMAKE (tested with CMAKE 3.5.2)
+* * Visual Studio (tested with Visual Studio 2015)
+* * OpenCV 3 (tested with OpenCV 3.2.0)
+* * Java 1.8 (tested with Java 1.8.0_121)
+
+### Running CMAKE with Visual Studio 2015 and OpenCV 3.2.0 (x64)
 
 * * Working directory: **bgslibrary\wrapper_java**
 
@@ -25,7 +31,7 @@ cd ..
 
 * Copy **libbgs_java_module.dll** to **bgslibrary\wrapper_java**
 
-* Compile Java source (tested with Java 1.8.0_121)
+* Compile Java source
 
 ```
 :: Compile
