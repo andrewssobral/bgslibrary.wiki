@@ -6,6 +6,9 @@
 * * OpenCV 3 (tested with OpenCV 3.2.0)
 * * Java 1.8 (tested with Java 1.8.0_121)
 
+* Download binaries:
+https://github.com/andrewssobral/bgslibrary/releases/download/bgslib_java_2.0.0/bgslibrary2_java_opencv320_x64.zip
+
 ### Running CMAKE with Visual Studio 2015 and OpenCV 3.2.0 (x64)
 
 * * Working directory: **bgslibrary\wrapper_java**
