@@ -25,7 +25,7 @@ cd ..
 
 * Copy **libbgs_java_module.dll** to **bgslibrary\wrapper_java**
 
-* Compile Java source
+* Compile Java source (tested with Java 1.8.0_121)
 
 ```
 :: Compile
