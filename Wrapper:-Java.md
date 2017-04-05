@@ -34,6 +34,8 @@ cd ..
 
 * Copy **libbgs_java_module.dll** to **bgslibrary\wrapper_java**
 
+* Copy **opencv_java320.dll** from **C:\OpenCV3.2.0\build\java\x64** to **bgslibrary\wrapper_java**
+
 * Compile Java source
 
 ```
