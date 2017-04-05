@@ -64,3 +64,9 @@ echo "Generating JNI"
 javah -cp .;../libs/opencv-320.jar bgslibrary.Main
 cd ..
 ```
+
+#### Video tutorial
+
+* The video tutorial below show all steps for compiling the Java wrapper for Windows users.
+
+[![JavaWrapper](https://img.youtube.com/vi/yUTGxtzbn3A/0.jpg)](https://www.youtube.com/watch?v=yUTGxtzbn3A)
