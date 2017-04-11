@@ -1,6 +1,6 @@
 
 ### Dependencies
-* OpenCV 3.x
+* OpenCV 3.x (tested with OpenCV 3.2.0)
 * GIT (tested with git version 2.7.2.windows.1).
 * CMAKE for Windows (tested with cmake version 3.1.1).
 * Microsoft Visual Studio (tested with VS2015).
@@ -20,7 +20,7 @@ git clone https://github.com/andrewssobral/bgslibrary.git
 4) Set your OpenCV PATH:
 ```
 setlocal
-set OpenCV_DIR=C:\OpenCV3.1.0\build
+set OpenCV_DIR=C:\OpenCV3.2.0\build
 ```
 
 5) Launch CMAKE:
@@ -45,12 +45,12 @@ Now, you will see something like:
 -- OpenCV ARCH: x64
 -- OpenCV RUNTIME: vc14
 -- OpenCV STATIC: ON
--- Found OpenCV 3.1.0 in C:/OpenCV3.1.0/build/x64/vc14/lib
--- You might need to add C:\OpenCV3.1.0\build\x64\vc14\bin to your PATH to be able to run your applications.
+-- Found OpenCV 3.2.0 in C:/OpenCV3.2.0/build/x64/vc14/lib
+-- You might need to add C:\OpenCV3.2.0\build\x64\vc14\bin to your PATH to be able to run your applications.
 -- OpenCV library status:
---     version: 3.1.0
+--     version: 3.2.0
 --     libraries: opencv_world;opencv_videostab;opencv_videoio;opencv_video;opencv_superres;opencv_stitching;opencv_shape;opencv_photo;opencv_objdetect;opencv_ml;opencv_imgproc;opencv_imgcodecs;opencv_highgui;opencv_flann;opencv_features2d;opencv_core;opencv_calib3d
---     include path: C:/OpenCV3.1.0/build/include;C:/OpenCV3.1.0/build/include/opencv
+--     include path: C:/OpenCV3.2.0/build/include;C:/OpenCV3.2.0/build/include/opencv
 -- Configuring done
 -- Generating done
 -- Build files have been written to: C:/bgslibrary/build
