@@ -9,7 +9,7 @@
 
 * [BGSLibrary with OpenCV 2.4.x and Visual Studio 2013 from CMAKE (Recommended)](https://github.com/andrewssobral/bgslibrary/wiki/Compiling-BGSLibrary-with-OpenCV-2.4.x-and-Visual-Studio-2013-from-CMAKE)
 
-* [BGSLibrary with OpenCV 3.1.0 and Visual Studio 2015 from CMAKE (Recommended)](https://github.com/andrewssobral/bgslibrary/wiki/Compiling-BGSLibrary-with-OpenCV-3.x-and-Visual-Studio-2015-from-CMAKE)
+* [BGSLibrary with OpenCV 3.2.0 and Visual Studio 2015 from CMAKE (Recommended)](https://github.com/andrewssobral/bgslibrary/wiki/Compiling-BGSLibrary-with-OpenCV-3.x-and-Visual-Studio-2015-from-CMAKE)
 
 * [BGSLibrary with Visual Studio 2010 and Opencv 2.4.x (Manually)](https://github.com/andrewssobral/bgslibrary/wiki/Compiling-BGSLibrary-with-Visual-Studio-2010-and-Opencv-2.4.x)
 
