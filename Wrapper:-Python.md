@@ -68,7 +68,7 @@ cmake -D OpenCV_DIR=%OpenCV_DIR% -D BOOST_INCLUDEDIR=%BOOST_ROOT% -D BOOST_LIBRA
 
 ::----------------------------------
 :: For OpenCV 3 + Visual Studio 2015
-::---------------------------------------
+::----------------------------------
 set OpenCV_DIR=C:\OpenCV3.2.0\build
 set PATH=%PATH%;%OpenCV_DIR%\x64\vc14\bin
 set BOOST_ROOT=C:\boost_1_64_0
