@@ -141,10 +141,10 @@ python Demo.py
 
 * Tested on:
 
-* * Ubuntu 14.04 
-* * Python 2.7.6
-* * GCC 4.8.4
-* * OpenCV 2.x
+* * Ubuntu 14.04 and 16.04
+* * Python 2.7.6 and Python 3.6.1 (Anaconda Python)
+* * GCC 4.8.4 and 5.4.0
+* * OpenCV 2.x and OpenCV 3.2
 
 
 
