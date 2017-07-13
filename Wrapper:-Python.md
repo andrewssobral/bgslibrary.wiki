@@ -126,9 +126,9 @@ cmake -D OpenCV_DIR=%OpenCV_DIR% -D BOOST_INCLUDEDIR=%BOOST_ROOT% -D BOOST_LIBRA
 
 * At the end, you will see **libbgs.pyd** file in your **C:\bgslibrary\build** path.
 
-* Copy **C:\bgslibrary\build\libbgs.pyd** to **C:\bgslibrary\ **
+* Copy **C:\bgslibrary\build\libbgs.pyd** to **C:\bgslibrary**
 
-* Now, copy all *.dll files from **C:\boost_1_64_0\lib64-pyconda-msvc-14.0\lib** (or **C:\boost_1_64_0\lib64-pyconda-msvc-12.0\lib** for 2013 users) to **C:\bgslibrary\ **.
+* Now, copy all *.dll files from **C:\boost_1_64_0\lib64-pyconda-msvc-14.0\lib** (or **C:\boost_1_64_0\lib64-pyconda-msvc-12.0\lib** for 2013 users) to **C:\bgslibrary**.
 
 * Next, go to windows console and run:
 ```
