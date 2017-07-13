@@ -170,15 +170,19 @@ conda install boost
 git clone https://github.com/andrewssobral/bgslibrary.git
 cd bgslibrary/build
 
-cmake -DBGS_PYTHON_SUPPORT=ON \ 
-  -DPYTHON_INCLUDE_DIR=$(python -c "from distutils.sysconfig import get_python_inc; print(get_python_inc())") \
-  -DPYTHON_LIBRARY=$(python -c "import distutils.sysconfig as sysconfig; print(sysconfig.get_config_var('LIBDIR'))") \
-  -DBOOST_INCLUDEDIR=$HOME/anaconda/include \
-  -DBOOST_LIBRARYDIR=$HOME/anaconda/lib ..
+cmake -D BGS_PYTHON_SUPPORT=ON ..
+
+:: Or (if you need to specify some paths)
+cmake -D BGS_PYTHON_SUPPORT=ON \ 
+  -D PYTHON_INCLUDE_DIR=$(python -c "from distutils.sysconfig import get_python_inc; print(get_python_inc())") \
+  -D PYTHON_LIBRARY=$(python -c "import distutils.sysconfig as sysconfig; print(sysconfig.get_config_var('LIBDIR'))") \
+  -D BOOST_INCLUDEDIR=$HOME/anaconda/include \
+  -D BOOST_LIBRARYDIR=$HOME/anaconda/lib ..
 
 make -j8
 
-(add 'libbgs.so' to your Python path)
+:: Add 'libbgs.so' to your Python path
+export PYTHONPATH="${PYTHONPATH}:/root/bgslibrary/build"
 
 cd ..
 python Demo.py
