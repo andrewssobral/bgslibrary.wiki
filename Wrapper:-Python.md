@@ -8,7 +8,7 @@
 * Tested on:
 
 * * Windows 10 Pro
-* * Python 2.7.13
+* * Python 2.7.13 (Anaconda Python)
 * * Visual Studio 2013 and 2015
 * * OpenCV 2.4.10 and 3.2.0
 * * Boost 1.64.0
@@ -21,11 +21,47 @@
 
 * Go to command line and run:
 ```
+.\bootstrap.bat
+
+:: Edit project-config.jam by adding the configuration below at the end of file.
+using python
+    : 2.7                            # Version
+    : C:\\Anaconda2\\python.exe      # Python Path
+    : C:\\Anaconda2\\include         # include path
+    : C:\\Anaconda2\\libs            # lib path(s)
+    : <define>BOOST_ALL_NO_LIB=1
+    ;
+
 :: For Visual Studio 2013
 .\b2 -j1 toolset=msvc-12.0 variant=release threading=multi link=static,shared runtime-link=static,shared --build-type=complete address-model=64 --stagedir=lib64-pyconda-msvc-12.0 --with-python stage
 
 :: For Visual Studio 2015
 .\b2 -j1 toolset=msvc-14.0 variant=release threading=multi link=static,shared runtime-link=static,shared --build-type=complete address-model=64 --stagedir=lib64-pyconda-msvc-14.0 --with-python stage
+```
+
+* At the end of compilation, all *.lib and *.dll files are available at:
+```
+:: For Visual Studio 2013
+C:\boost_1_64_0\lib64-pyconda-msvc-12.0\lib
+
+:: For Visual Studio 2015
+C:\boost_1_64_0\lib64-pyconda-msvc-14.0\lib
+```
+
+### Compiling BGSLibrary with Python support on Windows
+
+* Step-by-step Instructions
+```
+git clone https://github.com/andrewssobral/bgslibrary.git
+
+cd build
+cmake -DBGS_PYTHON_SUPPORT=ON ..
+make
+
+(add 'libbgs.so' to your Python path)
+
+cd ..
+python Demo.py
 ```
 
 
