@@ -21,9 +21,10 @@
 
 * Go to command line and run:
 ```
+:: Setup
 .\bootstrap.bat
 
-:: Edit project-config.jam by adding the configuration below at the end of file.
+:: Edit project-config.jam by adding the configuration below at the end of the file.
 using python
     : 2.7                            # Version
     : C:\\Anaconda2\\python.exe      # Python Path
@@ -32,10 +33,10 @@ using python
     : <define>BOOST_ALL_NO_LIB=1
     ;
 
-:: For Visual Studio 2013
+:: For Visual Studio 2013 users
 .\b2 -j1 toolset=msvc-12.0 variant=release threading=multi link=static,shared runtime-link=static,shared --build-type=complete address-model=64 --stagedir=lib64-pyconda-msvc-12.0 --with-python stage
 
-:: For Visual Studio 2015
+:: For Visual Studio 2015 users
 .\b2 -j1 toolset=msvc-14.0 variant=release threading=multi link=static,shared runtime-link=static,shared --build-type=complete address-model=64 --stagedir=lib64-pyconda-msvc-14.0 --with-python stage
 ```
 
