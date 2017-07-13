@@ -1,4 +1,35 @@
-## Building BGSLibrary with Python support
+* Dependencies:
+
+* * Boost library
+* * Python library
+
+## Building BGSLibrary with Python support on Windows
+
+* Tested on:
+
+* * Windows 10 Pro
+* * Python 2.7.13
+* * Visual Studio 2013 and 2015
+* * OpenCV 2.4.10 and 3.2.0
+* * Boost 1.64.0
+
+### Compiling Boost with Python support on Windows
+
+* Download **Boost 1.64.0** from https://dl.bintray.com/boostorg/release/1.64.0/source/
+
+* Unzip at **C:\boost_1_64_0**
+
+* Go to command line and run:
+```
+:: For Visual Studio 2013
+.\b2 -j1 toolset=msvc-12.0 variant=release threading=multi link=static,shared runtime-link=static,shared --build-type=complete address-model=64 --stagedir=lib64-pyconda-msvc-12.0 --with-python stage
+
+:: For Visual Studio 2015
+.\b2 -j1 toolset=msvc-14.0 variant=release threading=multi link=static,shared runtime-link=static,shared --build-type=complete address-model=64 --stagedir=lib64-pyconda-msvc-14.0 --with-python stage
+```
+
+
+## Building BGSLibrary with Python support on Linux
 
 * Tested on:
 
@@ -7,10 +38,7 @@
 * * GCC 4.8.4
 * * OpenCV 2.x
 
-* Dependencies:
 
-* * Boost library
-* * Python library
 
 * Step-by-step Instructions
 ```
