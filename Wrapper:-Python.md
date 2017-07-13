@@ -40,7 +40,7 @@ using python
 .\b2 -j1 toolset=msvc-14.0 variant=release threading=multi link=static,shared runtime-link=static,shared --build-type=complete address-model=64 --stagedir=lib64-pyconda-msvc-14.0 --with-python stage
 ```
 
-* At the end of compilation, all ** *.lib ** and ** *.dll ** files are available at:
+* At the end of compilation, all ***.lib** and ***.dll** files are available at:
 ```
 :: For Visual Studio 2013
 C:\boost_1_64_0\lib64-pyconda-msvc-12.0\lib
