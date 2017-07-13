@@ -56,8 +56,19 @@ C:\boost_1_64_0\lib64-pyconda-msvc-14.0\lib
 git clone https://github.com/andrewssobral/bgslibrary.git
 cd bgslibrary\build
 
+::---------------------------------------
+:: For OpenCV 2.4.10 + Visual Studio 2013
+set OpenCV_DIR=C:\OpenCV2.4.10\build
+set PATH=%PATH%;%OpenCV_DIR%\x64\vc12\bin
+set BOOST_ROOT=C:\boost_1_64_0
+set BOOST_LIBRARYDIR=%BOOST_ROOT%\lib64-pyconda-msvc-12.0\lib
+
+cmake -D OpenCV_DIR=%OpenCV_DIR% -D BOOST_INCLUDEDIR=%BOOST_ROOT% -D BOOST_LIBRARYDIR=%BOOST_LIBRARYDIR% -D BGS_PYTHON_SUPPORT=ON -G "Visual Studio 12 Win64" ..
+
+::----------------------------------
 :: For OpenCV 3 + Visual Studio 2015
 set OpenCV_DIR=C:\OpenCV3.2.0\build
+set PATH=%PATH%;%OpenCV_DIR%\x64\vc14\bin
 set BOOST_ROOT=C:\boost_1_64_0
 set BOOST_LIBRARYDIR=%BOOST_ROOT%\lib64-pyconda-msvc-14.0\lib
 
@@ -109,18 +120,16 @@ cmake -D OpenCV_DIR=%OpenCV_DIR% -D BOOST_INCLUDEDIR=%BOOST_ROOT% -D BOOST_LIBRA
 -- Build files have been written to: C:/bgslibrary/build
 ```
 
-* Next, open **bgslibrary.sln** in your Visual Studio 2015, check [RELEASE] mode and click on [Build].
+* Next, open **bgslibrary.sln** in your Visual Studio 2015 (or 2013), check **[RELEASE]** mode and click on **[Build]**.
 
 * At the end, you will see **libbgs.pyd** file in your **C:\bgslibrary\build** path.
 
-* Copy **C:\bgslibrary\build\libbgs.pyd** to **C:\bgslibrary\**
+* Copy **C:\bgslibrary\build\libbgs.pyd** to **C:\bgslibrary\ **
 
-* Now, copy all *.dll files from **C:\boost_1_64_0\lib64-pyconda-msvc-14.0\lib** to **C:\bgslibrary\**.
+* Now, copy all *.dll files from **C:\boost_1_64_0\lib64-pyconda-msvc-14.0\lib** (or **C:\boost_1_64_0\lib64-pyconda-msvc-12.0\lib** for 2013 users) to **C:\bgslibrary\ **.
 
 * Next, go to windows console and run:
 ```
-set PATH=%PATH%;%OpenCV_DIR%\x64\vc14\bin
-
 python Demo.py
 ```
 * Complete!
