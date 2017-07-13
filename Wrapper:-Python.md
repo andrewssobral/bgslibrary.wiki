@@ -54,16 +54,76 @@ C:\boost_1_64_0\lib64-pyconda-msvc-14.0\lib
 * Step-by-step Instructions
 ```
 git clone https://github.com/andrewssobral/bgslibrary.git
+cd bgslibrary\build
 
-cd build
-cmake -DBGS_PYTHON_SUPPORT=ON ..
-make
+:: For OpenCV 3 + Visual Studio 2015
+set OpenCV_DIR=C:\OpenCV3.2.0\build
+set BOOST_ROOT=C:\boost_1_64_0
+set BOOST_LIBRARYDIR=%BOOST_ROOT%\lib64-pyconda-msvc-14.0\lib
 
-(add 'libbgs.so' to your Python path)
+cmake -D OpenCV_DIR=%OpenCV_DIR% -D BOOST_INCLUDEDIR=%BOOST_ROOT% -D BOOST_LIBRARYDIR=%BOOST_LIBRARYDIR% -D BGS_PYTHON_SUPPORT=ON -G "Visual Studio 14 Win64" ..
+```
 
-cd ..
+* You will see something similar to:
+```
+-- The C compiler identification is MSVC 19.0.24215.1
+-- The CXX compiler identification is MSVC 19.0.24215.1
+-- Check for working C compiler: C:/Program Files (x86)/Microsoft Visual Studio 14.0/VC/bin/x86_amd64/cl.exe
+-- Check for working C compiler: C:/Program Files (x86)/Microsoft Visual Studio 14.0/VC/bin/x86_amd64/cl.exe -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files (x86)/Microsoft Visual Studio 14.0/VC/bin/x86_amd64/cl.exe
+-- Check for working CXX compiler: C:/Program Files (x86)/Microsoft Visual Studio 14.0/VC/bin/x86_amd64/cl.exe -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- BGSLIBRARY WITH PYTHON SUPPORT: ON
+-- OpenCV ARCH: x64
+-- OpenCV RUNTIME: vc14
+-- OpenCV STATIC: OFF
+-- Found OpenCV: C:/OpenCV3.2.0/build (found version "3.2.0")
+-- Found OpenCV 3.2.0 in C:/OpenCV3.2.0/build/x64/vc14/lib
+-- You might need to add C:\OpenCV3.2.0\build\x64\vc14\bin to your PATH to be able to run your applications.
+-- OpenCV library status:
+--     version: 3.2.0
+--     libraries: opencv_calib3d;opencv_core;opencv_features2d;opencv_flann;opencv_highgui;opencv_imgcodecs;opencv_imgproc;opencv_ml;opencv_objdetect;opencv_photo;opencv_shape;opencv_stitching;opencv_superres;opencv_video;opencv_videoio;opencv_videostab;opencv_world
+--     include path: C:/OpenCV3.2.0/build/include;C:/OpenCV3.2.0/build/include/opencv
+-- Boost version: 1.64.0
+-- Found the following Boost libraries:
+--   python
+-- Found PythonInterp: C:/Anaconda2/python.exe (found version "2.7.13")
+-- Found PythonLibs: C:/Anaconda2/libs/python27.lib (found version "2.7.13")
+-- Boost library status:
+--     version: 106400
+--     libraries: C:/boost_1_64_0/lib64-pyconda-msvc-14.0/lib/libboost_python-vc140-mt-1_64.lib
+--     include path: C:/boost_1_64_0
+-- Python library status:
+--     executable: C:/Anaconda2/python.exe
+--     version: 2.7.13
+--     library: C:/Anaconda2/libs/python27.lib
+--     include path: C:/Anaconda2/include
+-- NUMPY_INCLUDE_DIR: C:\Anaconda2\lib\site-packages\numpy\core\include
+-- Configuring done
+-- Generating done
+-- Build files have been written to: C:/bgslibrary/build
+```
+
+* Next, open **bgslibrary.sln** in your Visual Studio 2015, check [RELEASE] mode and click on [Build].
+
+* At the end, you will see **libbgs.pyd** file in your **C:\bgslibrary\build** path.
+
+* Copy **C:\bgslibrary\build\libbgs.pyd** to **C:\bgslibrary\**
+
+* Now, copy all *.dll files from **C:\boost_1_64_0\lib64-pyconda-msvc-14.0\lib** to **C:\bgslibrary\**.
+
+* Next, go to windows console and run:
+```
+set PATH=%PATH%;%OpenCV_DIR%\x64\vc14\bin
+
 python Demo.py
 ```
+* Complete!
 
 
 ## Building BGSLibrary with Python support on Linux
