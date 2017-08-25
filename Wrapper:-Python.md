@@ -215,3 +215,59 @@ Anaconda Python:
 cd $HOME/anaconda/include
 ln -s $HOME/anaconda/lib/python2.7/site-packages/numpy/core/include/numpy numpy
 ```
+
+## Building BGSLibrary with Python support on Mac OS X
+
+* Similar to build process on Linux.
+
+* Just rename the final lib from **.dylib** to **.so**: ```cp libbgs.dylib libbgs.so```.
+
+* Add 'libbgs.so' to your Python path.
+
+* Tested on:
+
+* * macOS Sierra (10.12.6)
+* * Python 2.7.13 and Python 3.6.1 (Anaconda Python)
+* * OpenCV 3.3.0
+
+```
+$ cmake -D BGS_PYTHON_SUPPORT=ON ..
+-- The C compiler identification is AppleClang 8.1.0.8020042
+-- The CXX compiler identification is AppleClang 8.1.0.8020042
+-- Check for working C compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc
+-- Check for working C compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++
+-- Check for working CXX compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- BGSLIBRARY WITH PYTHON SUPPORT: ON
+-- Found OpenCV: /usr/local (found version "3.3.0") 
+-- OpenCV library status:
+--     version: 3.3.0
+--     libraries: opencv_calib3d;opencv_core;opencv_dnn;opencv_features2d;opencv_flann;opencv_highgui;opencv_imgcodecs;opencv_imgproc;opencv_ml;opencv_objdetect;opencv_photo;opencv_shape;opencv_stitching;opencv_superres;opencv_video;opencv_videoio;opencv_videostab;opencv_aruco;opencv_bgsegm;opencv_bioinspired;opencv_ccalib;opencv_datasets;opencv_dnn_modern;opencv_dpm;opencv_face;opencv_fuzzy;opencv_hdf;opencv_img_hash;opencv_line_descriptor;opencv_optflow;opencv_phase_unwrapping;opencv_plot;opencv_reg;opencv_rgbd;opencv_saliency;opencv_stereo;opencv_structured_light;opencv_surface_matching;opencv_text;opencv_tracking;opencv_xfeatures2d;opencv_ximgproc;opencv_xobjdetect;opencv_xphoto
+--     include path: /usr/local/include;/usr/local/include/opencv
+-- Boost version: 1.65.0
+-- Found the following Boost libraries:
+--   python
+-- Found PythonInterp: /Users/andrewssobral/anaconda/bin/python (found version "2.7.13") 
+-- Found PythonLibs: /Users/andrewssobral/anaconda/lib/libpython2.7.dylib (found version "2.7.13") 
+-- Boost library status:
+--     version: 106500
+--     libraries: /usr/local/lib/libboost_python.dylib
+--     include path: /usr/local/include
+-- Python library status:
+--     executable: /Users/andrewssobral/anaconda/bin/python
+--     version: 2.7.13
+--     library: /Users/andrewssobral/anaconda/lib/libpython2.7.dylib
+--     include path: /Users/andrewssobral/anaconda/include/python2.7
+-- NUMPY_INCLUDE_DIR: /Users/andrewssobral/anaconda/lib/python2.7/site-packages/numpy/core/include
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /Users/andrewssobral/bgslibrary/build
+```
