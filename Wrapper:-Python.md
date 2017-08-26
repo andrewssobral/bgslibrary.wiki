@@ -170,7 +170,11 @@ conda install boost
 git clone https://github.com/andrewssobral/bgslibrary.git
 cd bgslibrary/build
 
+:: For Python 2.x:
 cmake -D BGS_PYTHON_SUPPORT=ON ..
+
+:: For Python 3.x:
+cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=3 ..
 
 :: Or (if you need to specify some paths)
 cmake -D BGS_PYTHON_SUPPORT=ON \ 
@@ -230,6 +234,17 @@ ln -s $HOME/anaconda/lib/python2.7/site-packages/numpy/core/include/numpy numpy
 * * Python 2.7.13 and Python 3.6.1 (Anaconda Python)
 * * OpenCV 3.3.0
 
+For Python 2.x:
+```
+cmake -D BGS_PYTHON_SUPPORT=ON ..
+```
+For Python 3.x:
+```
+cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=3 ..
+```
+Support for Xcode: just append ```-G "Xcode"``` at the end.
+
+Example:
 ```
 $ cmake -D BGS_PYTHON_SUPPORT=ON ..
 -- The C compiler identification is AppleClang 8.1.0.8020042
