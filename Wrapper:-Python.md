@@ -18,7 +18,7 @@ For Python 3.x you should add **BGS_PYTHON_VERSION=3** in your cmake command, fo
 cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=3 ..
 ```
 
-### Compiling Boost with Python support on Windows
+### Compiling Boost with Python 2.x support on Windows
 
 * Download **Boost 1.64.0** from https://dl.bintray.com/boostorg/release/1.64.0/source/
 
@@ -54,7 +54,7 @@ C:\boost_1_64_0\lib64-pyconda-msvc-12.0\lib
 C:\boost_1_64_0\lib64-pyconda-msvc-14.0\lib
 ```
 
-### Compiling BGSLibrary with Python support on Windows
+### Compiling BGSLibrary with Python 2.x support on Windows
 
 * Step-by-step Instructions
 ```
