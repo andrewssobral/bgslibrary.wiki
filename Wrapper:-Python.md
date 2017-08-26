@@ -1,7 +1,7 @@
 * Dependencies:
 
 * * Boost library
-* * Python library
+* * Python library (2.x or 3.x)
 
 ## Building BGSLibrary with Python support on Windows
 
