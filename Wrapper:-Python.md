@@ -153,7 +153,13 @@ python Demo.py
 git clone https://github.com/andrewssobral/bgslibrary.git
 
 cd build
-cmake -DBGS_PYTHON_SUPPORT=ON ..
+
+:: For Python 2.x:
+cmake -D BGS_PYTHON_SUPPORT=ON ..
+
+:: For Python 3.x:
+cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=3 ..
+
 make
 
 (add 'libbgs.so' to your Python path)
