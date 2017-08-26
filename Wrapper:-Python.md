@@ -13,6 +13,11 @@
 * * OpenCV 2.4.10 and 3.2.0
 * * Boost 1.64.0
 
+For Python 3.x you should add **BGS_PYTHON_VERSION=3** in your cmake command, for example:
+```
+cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=3 ..
+```
+
 ### Compiling Boost with Python support on Windows
 
 * Download **Boost 1.64.0** from https://dl.bintray.com/boostorg/release/1.64.0/source/
