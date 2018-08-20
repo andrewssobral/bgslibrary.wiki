@@ -25,3 +25,13 @@ chmod +x *.sh
 ```
 
 <p align="center"><img src="https://sites.google.com/site/andrewssobral/bgslibrary_ubuntu.png" border="0" /></p>
+
+
+### (Video) Build & Execute BGSLibrary on MacOSX using CMake
+
+<p align="center"><a href=https://www.youtube.com/watch?v=E7gm6sGSoIA>https://www.youtube.com/watch?v=E7gm6sGSoIA</a></p>
+<p align="center">
+<a href="https://www.youtube.com/watch?v=E7gm6sGSoIA" target="_blank">
+<img src="https://sites.google.com/site/andrewssobral/bgslib_macosx.png?width=600" border="0" />
+</a>
+</p>
