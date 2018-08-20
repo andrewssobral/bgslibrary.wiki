@@ -67,3 +67,12 @@ cp bgslibrary_gui ../../
 ```
 
 ![BGSLibrary QT GUI](https://sites.google.com/site/andrewssobral/bgslibrary2_qt_gui_osx.png "BGSLibrary QT GUI")
+
+### (Video) Build & Execute BGSLibrary QT GUI on MacOSX using CMake
+
+<p align="center"><a href=https://youtu.be/vl0c-mXWQEo>https://youtu.be/vl0c-mXWQEo</a></p>
+<p align="center">
+<a href="https://youtu.be/vl0c-mXWQEo" target="_blank">
+<img src="https://sites.google.com/site/andrewssobral/bgslib_qtgui_macosx.png?width=600" border="0" />
+</a>
+</p>
