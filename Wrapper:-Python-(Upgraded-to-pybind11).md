@@ -1,7 +1,9 @@
 * Dependencies:
 
-* * Boost library
 * * Python library (2.x or 3.x)
+* * ~~Boost library~~ (no need to install Boost C++ Libraries or Boost.Python anymore)
+
+*After several issues related by users to compile/build Boost.Python, so I get rid of Boost.Python and used [pybind11](https://github.com/pybind/pybind11). **pybind11** is essentially a header only reimplementation of Boost.Python with C++11, and without any dependency on boost.*
 
 ## Building BGSLibrary with Python support on Windows
 
@@ -11,47 +13,11 @@
 * * Python 2.7.13 (Anaconda Python)
 * * Visual Studio 2013 and 2015
 * * OpenCV 2.4.10 and 3.2.0
-* * Boost 1.64.0
+* * ~~Boost 1.64.0~~
 
-For Python 3.x you should add **BGS_PYTHON_VERSION=3** in your cmake command, for example:
+For Python 2.x you should add **BGS_PYTHON_VERSION=2** (BGS_PYTHON_VERSION=3 by default) in your cmake command, for example:
 ```
-cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=3 ..
-```
-
-### Compiling Boost with Python 2.x support on Windows
-
-* Download **Boost 1.64.0** from https://dl.bintray.com/boostorg/release/1.64.0/source/
-
-* Unzip at **C:\boost_1_64_0**
-
-* Go to command line and run:
-```
-:: Setup
-.\bootstrap.bat
-
-:: Edit project-config.jam by adding the configuration below at the end of the file.
-using python
-    : 2.7                            # Version
-    : C:\\Anaconda2\\python.exe      # Python Path
-    : C:\\Anaconda2\\include         # include path
-    : C:\\Anaconda2\\libs            # lib path(s)
-    : <define>BOOST_ALL_NO_LIB=1
-    ;
-
-:: For Visual Studio 2013 users
-.\b2 -j1 toolset=msvc-12.0 variant=release threading=multi link=static,shared runtime-link=static,shared --build-type=complete address-model=64 --stagedir=lib64-pyconda-msvc-12.0 --with-python stage
-
-:: For Visual Studio 2015 users
-.\b2 -j1 toolset=msvc-14.0 variant=release threading=multi link=static,shared runtime-link=static,shared --build-type=complete address-model=64 --stagedir=lib64-pyconda-msvc-14.0 --with-python stage
-```
-
-* At the end of compilation, all ***.lib** and ***.dll** files are available at:
-```
-:: For Visual Studio 2013
-C:\boost_1_64_0\lib64-pyconda-msvc-12.0\lib
-
-:: For Visual Studio 2015
-C:\boost_1_64_0\lib64-pyconda-msvc-14.0\lib
+cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=2 ..
 ```
 
 ### Compiling BGSLibrary with Python 2.x support on Windows
@@ -66,20 +32,16 @@ cd bgslibrary\build
 ::---------------------------------------
 set OpenCV_DIR=C:\OpenCV2.4.10\build
 set PATH=%PATH%;%OpenCV_DIR%\x64\vc12\bin
-set BOOST_ROOT=C:\boost_1_64_0
-set BOOST_LIBRARYDIR=%BOOST_ROOT%\lib64-pyconda-msvc-12.0\lib
 
-cmake -D OpenCV_DIR=%OpenCV_DIR% -D BOOST_INCLUDEDIR=%BOOST_ROOT% -D BOOST_LIBRARYDIR=%BOOST_LIBRARYDIR% -D BGS_PYTHON_SUPPORT=ON -G "Visual Studio 12 Win64" ..
+cmake -D OpenCV_DIR=%OpenCV_DIR% -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=2 -G "Visual Studio 12 Win64" ..
 
 ::----------------------------------
 :: For OpenCV 3 + Visual Studio 2015
 ::----------------------------------
 set OpenCV_DIR=C:\OpenCV3.2.0\build
 set PATH=%PATH%;%OpenCV_DIR%\x64\vc14\bin
-set BOOST_ROOT=C:\boost_1_64_0
-set BOOST_LIBRARYDIR=%BOOST_ROOT%\lib64-pyconda-msvc-14.0\lib
 
-cmake -D OpenCV_DIR=%OpenCV_DIR% -D BOOST_INCLUDEDIR=%BOOST_ROOT% -D BOOST_LIBRARYDIR=%BOOST_LIBRARYDIR% -D BGS_PYTHON_SUPPORT=ON -G "Visual Studio 14 Win64" ..
+cmake -D OpenCV_DIR=%OpenCV_DIR% -D BGS_PYTHON_SUPPORT=ON -G "Visual Studio 14 Win64" ..
 ```
 
 * You will see something similar to:
@@ -107,15 +69,8 @@ cmake -D OpenCV_DIR=%OpenCV_DIR% -D BOOST_INCLUDEDIR=%BOOST_ROOT% -D BOOST_LIBRA
 --     version: 3.2.0
 --     libraries: opencv_calib3d;opencv_core;opencv_features2d;opencv_flann;opencv_highgui;opencv_imgcodecs;opencv_imgproc;opencv_ml;opencv_objdetect;opencv_photo;opencv_shape;opencv_stitching;opencv_superres;opencv_video;opencv_videoio;opencv_videostab;opencv_world
 --     include path: C:/OpenCV3.2.0/build/include;C:/OpenCV3.2.0/build/include/opencv
--- Boost version: 1.64.0
--- Found the following Boost libraries:
---   python
 -- Found PythonInterp: C:/Anaconda2/python.exe (found version "2.7.13")
 -- Found PythonLibs: C:/Anaconda2/libs/python27.lib (found version "2.7.13")
--- Boost library status:
---     version: 106400
---     libraries: C:/boost_1_64_0/lib64-pyconda-msvc-14.0/lib/libboost_python-vc140-mt-1_64.lib
---     include path: C:/boost_1_64_0
 -- Python library status:
 --     executable: C:/Anaconda2/python.exe
 --     version: 2.7.13
@@ -133,9 +88,7 @@ cmake -D OpenCV_DIR=%OpenCV_DIR% -D BOOST_INCLUDEDIR=%BOOST_ROOT% -D BOOST_LIBRA
 
 * Copy **C:\bgslibrary\build\libbgs.pyd** to **C:\bgslibrary**.
 
-* Now, copy all ***.dll** files from **C:\boost_1_64_0\lib64-pyconda-msvc-14.0\lib** (or from **C:\boost_1_64_0\lib64-pyconda-msvc-12.0\lib** for 2013 users) to **C:\bgslibrary**.
-
-* Next, go to windows console and run:
+* Next, go to the previous windows console and run:
 ```
 python Demo.py
 ```
@@ -152,7 +105,6 @@ python Demo.py
 * * OpenCV 2.x and OpenCV 3.2
 
 
-
 * Step-by-step Instructions
 ```
 git clone https://github.com/andrewssobral/bgslibrary.git
@@ -160,10 +112,10 @@ git clone https://github.com/andrewssobral/bgslibrary.git
 cd build
 
 :: For Python 2.x:
-cmake -D BGS_PYTHON_SUPPORT=ON ..
+cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=2 ..
 
 :: For Python 3.x:
-cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=3 ..
+cmake -D BGS_PYTHON_SUPPORT=ON ..
 
 make
 
@@ -182,17 +134,15 @@ git clone https://github.com/andrewssobral/bgslibrary.git
 cd bgslibrary/build
 
 :: For Python 2.x:
-cmake -D BGS_PYTHON_SUPPORT=ON ..
+cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=2 ..
 
 :: For Python 3.x:
-cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=3 ..
+cmake -D BGS_PYTHON_SUPPORT=ON ..
 
 :: Or (if you need to specify some paths)
 cmake -D BGS_PYTHON_SUPPORT=ON \ 
   -D PYTHON_INCLUDE_DIR=$(python -c "from distutils.sysconfig import get_python_inc; print(get_python_inc())") \
-  -D PYTHON_LIBRARY=$(python -c "import distutils.sysconfig as sysconfig; print(sysconfig.get_config_var('LIBDIR'))") \
-  -D BOOST_INCLUDEDIR=$HOME/anaconda/include \
-  -D BOOST_LIBRARYDIR=$HOME/anaconda/lib ..
+  -D PYTHON_LIBRARY=$(python -c "import distutils.sysconfig as sysconfig; print(sysconfig.get_config_var('LIBDIR'))") ..
 
 make -j8
 
@@ -204,10 +154,6 @@ python Demo.py
 ```
 
 ### Known Issues
-
-* **error: variable type 'NumpyAllocator' is an abstract class** or **error: no member named 'refcount' in 'cv::Mat'**
-
-* * Unsolved issue (Not compatible with OpenCV 3) 
 
 * **fatal error: 'numpy/ndarrayobject.h' file not found**
 
@@ -247,11 +193,11 @@ ln -s $HOME/anaconda/lib/python2.7/site-packages/numpy/core/include/numpy numpy
 
 For Python 2.x:
 ```
-cmake -D BGS_PYTHON_SUPPORT=ON ..
+cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=2 ..
 ```
 For Python 3.x:
 ```
-cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=3 ..
+cmake -D BGS_PYTHON_SUPPORT=ON ..
 ```
 Support for Xcode: just append ```-G "Xcode"``` at the end.
 
@@ -278,15 +224,8 @@ $ cmake -D BGS_PYTHON_SUPPORT=ON ..
 --     version: 3.3.0
 --     libraries: opencv_calib3d;opencv_core;opencv_dnn;opencv_features2d;opencv_flann;opencv_highgui;opencv_imgcodecs;opencv_imgproc;opencv_ml;opencv_objdetect;opencv_photo;opencv_shape;opencv_stitching;opencv_superres;opencv_video;opencv_videoio;opencv_videostab;opencv_aruco;opencv_bgsegm;opencv_bioinspired;opencv_ccalib;opencv_datasets;opencv_dnn_modern;opencv_dpm;opencv_face;opencv_fuzzy;opencv_hdf;opencv_img_hash;opencv_line_descriptor;opencv_optflow;opencv_phase_unwrapping;opencv_plot;opencv_reg;opencv_rgbd;opencv_saliency;opencv_stereo;opencv_structured_light;opencv_surface_matching;opencv_text;opencv_tracking;opencv_xfeatures2d;opencv_ximgproc;opencv_xobjdetect;opencv_xphoto
 --     include path: /usr/local/include;/usr/local/include/opencv
--- Boost version: 1.65.0
--- Found the following Boost libraries:
---   python
 -- Found PythonInterp: /Users/andrewssobral/anaconda/bin/python (found version "2.7.13") 
 -- Found PythonLibs: /Users/andrewssobral/anaconda/lib/libpython2.7.dylib (found version "2.7.13") 
--- Boost library status:
---     version: 106500
---     libraries: /usr/local/lib/libboost_python.dylib
---     include path: /usr/local/include
 -- Python library status:
 --     executable: /Users/andrewssobral/anaconda/bin/python
 --     version: 2.7.13
