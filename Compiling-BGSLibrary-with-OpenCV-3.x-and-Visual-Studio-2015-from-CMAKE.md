@@ -12,7 +12,7 @@ Please follow the instructions below:
 
 2) Clone BGSLibrary git repository:
 ```
-git clone https://github.com/andrewssobral/bgslibrary.git
+git clone --recursive https://github.com/andrewssobral/bgslibrary.git
 ```
 
 3) Go to **bgslibrary/build** folder.
