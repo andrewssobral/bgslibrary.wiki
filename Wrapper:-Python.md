@@ -181,9 +181,7 @@ ln -s $HOME/anaconda/lib/python2.7/site-packages/numpy/core/include/numpy numpy
 
 * Similar to build process on Linux.
 
-* Just rename the final lib from **.dylib** to **.so**: ```cp libbgs.dylib libbgs.so```.
-
-* Add 'libbgs.so' to your Python path.
+* Just add the generated lib (e.g. **bgs.cpython-36m-darwin.so** for Python 3.6) to your Python path.
 
 * Tested on:
 
