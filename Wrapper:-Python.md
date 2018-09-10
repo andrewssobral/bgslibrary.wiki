@@ -181,7 +181,7 @@ ln -s $HOME/anaconda/lib/python2.7/site-packages/numpy/core/include/numpy numpy
 
 * Similar to build process on Linux.
 
-* Just add the generated lib (e.g. **bgs.cpython-36m-darwin.so** for Python 3.6) to your Python path.
+* Just add the generated lib (e.g. **bgs.so** for Python 2.7 or **bgs.cpython-36m-darwin.so** for Python 3.6) to your Python path.
 
 * Tested on:
 
