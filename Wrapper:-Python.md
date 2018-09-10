@@ -24,7 +24,7 @@ cmake -D BGS_PYTHON_SUPPORT=ON -D BGS_PYTHON_VERSION=2 ..
 
 * Step-by-step Instructions
 ```
-git clone https://github.com/andrewssobral/bgslibrary.git
+git clone --recursive https://github.com/andrewssobral/bgslibrary.git
 cd bgslibrary\build
 
 ::---------------------------------------
