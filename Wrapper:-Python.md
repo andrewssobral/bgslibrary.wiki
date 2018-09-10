@@ -119,7 +119,7 @@ cmake -D BGS_PYTHON_SUPPORT=ON ..
 
 make
 
-(add 'libbgs.so' to your Python path)
+(add 'bgs.so' to your Python path)
 
 cd ..
 python Demo.py
