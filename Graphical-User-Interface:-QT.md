@@ -55,7 +55,7 @@ brew link --overwrite --dry-run opencv3
 
 * Step-by-step Instructions
 ```
-git clone https://github.com/andrewssobral/bgslibrary.git
+git clone --recursive https://github.com/andrewssobral/bgslibrary.git
 
 cd bgslibrary/gui_qt/build
 cmake ..
