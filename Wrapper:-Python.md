@@ -107,7 +107,7 @@ python Demo.py
 
 * Step-by-step Instructions
 ```
-git clone https://github.com/andrewssobral/bgslibrary.git
+git clone --recursive https://github.com/andrewssobral/bgslibrary.git
 
 cd build
 
@@ -130,7 +130,7 @@ python Demo.py
 ```
 conda install boost
 
-git clone https://github.com/andrewssobral/bgslibrary.git
+git clone --recursive https://github.com/andrewssobral/bgslibrary.git
 cd bgslibrary/build
 
 :: For Python 2.x:
