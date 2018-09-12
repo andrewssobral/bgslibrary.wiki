@@ -1,3 +1,9 @@
+### Video tutorial
+
+[Compiling BGSLibrary with Python support on Docker (Windows)](https://www.youtube.com/watch?v=j8mLDykqwmQ)
+
+### Docker images
+
 [Update] New docker images are available at https://hub.docker.com/r/andrewssobral/bgslibrary/
 
 * **BGSLibrary + OpenCV 3.4.1 + Python 3.6**
