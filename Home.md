@@ -12,9 +12,19 @@ Current library version: **2.0.0** (see **[Build Status](https://github.com/andr
 
 * Installation instructions
 
+You can either install BGSLibrary via [pre-built binary package](https://github.com/andrewssobral/bgslibrary/releases) or build it from source:
+
 * * [Windows installation](https://github.com/andrewssobral/bgslibrary/wiki/Installation-instructions---Windows)
 
 * * [Ubuntu / OS X installation](https://github.com/andrewssobral/bgslibrary/wiki/Installation-instructions-Ubuntu-or-OSX)
+
+Supported Compilers are:
+
+    GCC 4.8 and above
+    Clang 3.4 and above
+    MSVC 2015, 2017
+
+Other compilers might work, but are not officially supported.
 
 * Graphical User Interface:
 
