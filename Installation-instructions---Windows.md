@@ -5,6 +5,9 @@
 * Visual Studio 2013 or 2015
 * CMake 3.4 or higher
 
+### Video tutorial
+[Compiling BGSLibrary with Python support on Windows 10 and MSVS 2017](https://www.youtube.com/watch?v=896Sg-4EiZE)
+
 ### Configuring and building BGSLibrary
 
 * [BGSLibrary with OpenCV 2.4.x and Visual Studio 2013 from CMAKE (Recommended)](https://github.com/andrewssobral/bgslibrary/wiki/Compiling-BGSLibrary-with-OpenCV-2.4.x-and-Visual-Studio-2013-from-CMAKE)
