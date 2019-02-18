@@ -66,6 +66,7 @@ cp bgslibrary_gui ../../
 ./bgslibrary_gui 
 ```
 
+
 ![BGSLibrary QT GUI](https://sites.google.com/site/andrewssobral/bgslibrary2_qt_gui_osx.png "BGSLibrary QT GUI")
 
 ### (Video) Build & Execute BGSLibrary QT GUI on MacOSX using CMake
@@ -76,3 +77,39 @@ cp bgslibrary_gui ../../
 <img src="https://sites.google.com/site/andrewssobral/bgslib_qtgui_macosx.png?width=600" border="0" />
 </a>
 </p>
+
+
+
+
+* Possible issues:
+
+If you have something like this:
+```
+CMake Warning at CMakeLists.txt:33 (find_package):
+  By not providing "FindQt5Widgets.cmake" in CMAKE_MODULE_PATH this project
+  has asked CMake to find a package configuration file provided by
+  "Qt5Widgets", but CMake did not find one.
+
+  Could not find a package configuration file provided by "Qt5Widgets" with
+  any of the following names:
+
+    Qt5WidgetsConfig.cmake
+    qt5widgets-config.cmake
+
+  Add the installation prefix of "Qt5Widgets" to CMAKE_PREFIX_PATH or set
+  "Qt5Widgets_DIR" to a directory containing one of the above files.  If
+  "Qt5Widgets" provides a separate development package or SDK, be sure it has
+  been installed.
+
+
+CMake Error at CMakeLists.txt:44 (QT5_ADD_RESOURCES):
+  Unknown CMake command "QT5_ADD_RESOURCES".
+
+
+-- Configuring incomplete, errors occurred!
+```
+
+You just need to specify the PATH of your QT installation, for example:
+
+`cmake .. -DCMAKE_PREFIX_PATH=/home/user/Qt/5.12.1/gcc_64`
+
