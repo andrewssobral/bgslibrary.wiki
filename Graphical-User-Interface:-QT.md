@@ -111,5 +111,8 @@ CMake Error at CMakeLists.txt:44 (QT5_ADD_RESOURCES):
 
 You just need to specify the PATH of your QT installation, for example:
 
-`cmake .. -DCMAKE_PREFIX_PATH=/home/user/Qt/5.12.1/gcc_64`
+On Linux:
+`cmake .. -DCMAKE_PREFIX_PATH=$HOME/Qt/5.12.1/gcc_64`
 
+On MacOS:
+`cmake .. -DCMAKE_PREFIX_PATH=$HOME/Qt/5.13.0/clang_64`
