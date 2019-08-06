@@ -1,10 +1,10 @@
 ## BGSLibrary
-[![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](http://www.gnu.org/licenses/gpl-3.0) [![Platform: Windows, Linux, OS X](https://img.shields.io/badge/Platform-Windows%2C%20Linux%2C%20OS%20X-lightgrey.svg)]() [![Wrapper: Java, Python, MATLAB](https://img.shields.io/badge/Wrapper-Java%2C%20Python%2C%20MATLAB-orange.svg)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](http://www.gnu.org/licenses/gpl-3.0) [![Platform: Windows, Linux, OS X](https://img.shields.io/badge/Platform-Windows%2C%20Linux%2C%20OS%20X-lightgrey.svg)]() [![Wrapper: Java, Python, MATLAB](https://img.shields.io/badge/Wrapper-Java%2C%20Python%2C%20MATLAB-orange.svg)]()
 
 ## Build status
-[![Release](https://img.shields.io/badge/Release-v2.0.0-blue.svg)]()
+[![Release](https://img.shields.io/badge/Release-v3.0.0-blue.svg)]()
 
-[![OpenCV2](https://img.shields.io/badge/OpenCV%202.x-passing-brightgreen.svg)]() [![OpenCV3](https://img.shields.io/badge/OpenCV%203.x-passing-brightgreen.svg)]()
+[![OpenCV2](https://img.shields.io/badge/OpenCV%202.x-passing-brightgreen.svg)]() [![OpenCV3](https://img.shields.io/badge/OpenCV%203.x-passing-brightgreen.svg)]() [![OpenCV4](https://img.shields.io/badge/OpenCV%204.x-passing-brightgreen.svg)]()
 
 | System | Status | Qt GUI | Python wrapper | MATLAB wrapper | Java wrapper |
 | --- | --- | --- | --- | --- | --- |
