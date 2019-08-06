@@ -1,3 +1,6 @@
+* Version 3.0.0: 
+New release! Changed software License from GPL-v3 to MIT. Big refactoring of the source code to be compatible with OpenCV 4.x. 
+
 * Version 2.0.0: 
 New release! Added a new platform-independent GUI based on Qt. New Python and MATLAB wrappers. New API and added three new algorithms: PAWCS, TwoPoints and ViBe. 
 
