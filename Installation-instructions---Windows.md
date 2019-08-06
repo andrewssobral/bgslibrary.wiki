@@ -1,9 +1,9 @@
 ## Windows installation
 
 ### Requirements
-* OpenCV 2.x or 3.x
-* Visual Studio 2013 or 2015
-* CMake 3.4 or higher
+* OpenCV 2.4.x, 3.4.x, 4.x
+* Visual Studio 2013, 2015, 2017
+* CMake 3.12 or higher
 
 ### Video tutorial
 [Compiling BGSLibrary with Python support on Windows 10 and MSVS 2017](https://www.youtube.com/watch?v=896Sg-4EiZE)
