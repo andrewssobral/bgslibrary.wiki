@@ -1,7 +1,7 @@
 Welcome to the bgslibrary wiki!
 ---
 
-Last page update: **06/08/2019**
+Last page update: **18/08/2019**
 
 Library Version: **3.0.0** (see **[Build Status](https://github.com/andrewssobral/bgslibrary/wiki/Build-status)** and **[Release Notes](https://github.com/andrewssobral/bgslibrary/wiki/Release-notes)** for more info)
 
