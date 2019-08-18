@@ -1,9 +1,27 @@
-* Dependencies:
+## Installation using PyPI repository
 
-* * Python library (2.x or 3.x)
-* * ~~Boost library~~ (no need to install Boost C++ Libraries or Boost.Python anymore)
+* Official PyPI package:
+https://pypi.org/project/pybgs/
 
-*After several issues related by users to compile/build Boost.Python, so I get rid of Boost.Python and used [pybind11](https://github.com/pybind/pybind11). **pybind11** is essentially a header only reimplementation of Boost.Python with C++11, and without any dependency on boost.*
+* Requirements:
+* * Python library (2.7.x or 3.x)
+* * OpenCV (2.4.x, 3.4.x or 4.x)
+
+* Install:
+```
+pip install pybgs
+```
+or
+```
+pip3 install pybgs
+```
+
+## Building Python wrapper from scratch
+
+* Requirements:
+
+* * Python library (2.7.x or 3.x)
+* * OpenCV (2.4.x, 3.4.x or 4.x)
 
 ## Building BGSLibrary with Python support on Windows
 
@@ -13,7 +31,6 @@
 * * Python 2.7.13 (Anaconda Python)
 * * Visual Studio 2013 and 2015
 * * OpenCV 2.4.10 and 3.2.0
-* * ~~Boost 1.64.0~~
 
 For Python 2.x you should add **BGS_PYTHON_VERSION=2** (BGS_PYTHON_VERSION=3 by default) in your cmake command, for example:
 ```
@@ -102,7 +119,7 @@ python Demo.py
 * * Ubuntu 14.04 and 16.04
 * * Python 2.7.6 and Python 3.6.1 (Anaconda Python)
 * * GCC 4.8.4 and 5.4.0
-* * OpenCV 2.x and OpenCV 3.2
+* * OpenCV 2.4.x and OpenCV 3.2
 
 
 * Step-by-step Instructions
@@ -119,7 +136,7 @@ cmake -D BGS_PYTHON_SUPPORT=ON ..
 
 make
 
-(add 'bgs.so' to your Python path)
+(add 'pybgs.so' to your Python path)
 
 cd ..
 python Demo.py
@@ -181,7 +198,7 @@ ln -s $HOME/anaconda/lib/python2.7/site-packages/numpy/core/include/numpy numpy
 
 * Similar to build process on Linux.
 
-* Just add the generated lib (e.g. **bgs.so** for Python 2.7 or **bgs.cpython-36m-darwin.so** for Python 3.6) to your Python path.
+* Just add the generated lib (e.g. **pybgs.so** for Python 2.7 or **pybgs.cpython-36m-darwin.so** for Python 3.6) to your Python path.
 
 * Tested on:
 
