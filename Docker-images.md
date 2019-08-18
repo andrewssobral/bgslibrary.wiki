@@ -4,18 +4,19 @@
 
 ### Docker images
 
-[Update] New docker images are available at https://hub.docker.com/r/andrewssobral/bgslibrary/
+The docker images are available at https://hub.docker.com/r/andrewssobral/bgslibrary/
 
-* **BGSLibrary + OpenCV 3.4.1 + Python 3.6**
+* **BGSLibrary 2.x + OpenCV 3.4.1 + Python 3.6**
 
 * * docker pull andrewssobral/bgslibrary:opencv_3.4.1py36
 * * https://github.com/andrewssobral/docker/blob/master/bgslibrary/from_opencv_341py36/Dockerfile
 
-* **BGSLibrary Python Wrapper + OpenCV 3.4.1 + Python 3.6**
+* **BGSLibrary 2.x + Python Wrapper + OpenCV 3.4.1 + Python 3.6**
 
 * * docker pull andrewssobral/bgslibrary:opencv_3.4.1py36_boost_167py
 * * https://github.com/andrewssobral/docker/blob/master/bgslibrary/from_opencv_341py36_boost_167py/Dockerfile
 
+#### Older images
 Docker images for BGSLibrary with OpenCV 2.4.13 and OpenCV 3.1.0.
 
 * **Ubuntu 16.04 + VNC + OpenCV 2.4.13 + Python 2.7 + BGSLibrary (master branch)**
