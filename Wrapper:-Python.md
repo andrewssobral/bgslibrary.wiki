@@ -23,6 +23,24 @@ pip3 install pybgs
 * * Python library (2.7.x or 3.x)
 * * OpenCV (2.4.x, 3.4.x or 4.x)
 
+```
+To build the bgslibrary:
+    python setup.py build
+To build and install:
+    python setup.py install
+To install using pip:
+    pip install .
+To install using PyPI:
+    pip install pybgs
+To package the wheel (after pip installing twine and wheel):
+    python setup.py bdist_wheel
+To upload the binary wheel to PyPi
+    twine upload dist/*.whl
+To upload the source distribution to PyPi
+    python setup.py sdist
+    twine upload dist/pybgs-*.tar.gz
+```
+
 ## Building BGSLibrary with Python support on Windows
 
 * Tested on:
