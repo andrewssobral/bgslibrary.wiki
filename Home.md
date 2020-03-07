@@ -1,7 +1,7 @@
 Welcome to the bgslibrary wiki!
 ---
 
-Last page update: **18/08/2019**
+Last page update: **07/03/2020**
 
 Library Version: **3.0.0** (see **[Build Status](https://github.com/andrewssobral/bgslibrary/wiki/Build-status)** and **[Release Notes](https://github.com/andrewssobral/bgslibrary/wiki/Release-notes)** for more info)
 
@@ -98,12 +98,12 @@ Videos
 
 <p align="center">
 <a href="https://www.youtube.com/watch?v=_UbERwuQ0OU" target="_blank">
-<img src="https://sites.google.com/site/andrewssobral/bgslibrary_qt_gui_video.png?width=600" border="0" />
+<img src="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_qt_gui_video.png" width="600" border="0" />
 </a>
 </p>
 
 <p align="center">
 <a href="https://www.youtube.com/watch?v=Ccqa9KBO9_U" target="_blank">
-<img src="https://sites.google.com/site/andrewssobral/bgslibrary_youtube.png?width=600" border="0" />
+<img src="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_youtube.png" width="600" border="0" />
 </a>
 </p>
