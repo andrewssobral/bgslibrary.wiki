@@ -9,25 +9,25 @@ BGSLibrary v1.9.2 with Java GUI for Windows 64bits (x64)
 
 
 <p align="center">
-<a href="https://sites.google.com/site/andrewssobral/bgslibrary_gui_screen01.png" target="_blank">
-<img src="https://sites.google.com/site/andrewssobral/bgslibrary_gui_screen01.png?width=815" border="0" />
+<a href="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_gui_screen01.png" target="_blank">
+<img src="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_gui_screen01.png" width="815" border="0" />
 </a>
 </p>
 
 <p align="center">
-<a href="https://sites.google.com/site/andrewssobral/bgslibrary_gui_screen02.png" target="_blank">
-<img src="https://sites.google.com/site/andrewssobral/bgslibrary_gui_screen02.png?width=815" border="0" />
+<a href="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_gui_screen02.png" target="_blank">
+<img src="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_gui_screen02.png" width="815" border="0" />
 </a>
 </p>
 
 <p align="center">
-<a href="https://sites.google.com/site/andrewssobral/bgslibrary_gui_screen03.png" target="_blank">
-<img src="https://sites.google.com/site/andrewssobral/bgslibrary_gui_screen03.png?width=815" border="0" />
+<a href="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_gui_screen03.png" target="_blank">
+<img src="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_gui_screen03.png" width="815" border="0" />
 </a>
 </p>
 
 <p align="center">
-<a href="https://sites.google.com/site/andrewssobral/bgslibrary_gui_screen04.png" target="_blank">
-<img src="https://sites.google.com/site/andrewssobral/bgslibrary_gui_screen04.png?width=815" border="0" />
+<a href="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_gui_screen04.png" target="_blank">
+<img src="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_gui_screen04.png" width="815" border="0" />
 </a>
 </p>
