@@ -6,7 +6,7 @@
 
 * * More info: https://github.com/andrewssobral/bgslibrary/releases/tag/bgslib_qtgui_2.0.0
 
-![BGSLibrary QT GUI](https://sites.google.com/site/andrewssobral/bgslibrary_qt_gui.png "BGSLibrary QT GUI")
+![BGSLibrary QT GUI](https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_qt_gui.png "BGSLibrary QT GUI")
 
 ## Building QT GUI from scratch
 
@@ -67,14 +67,14 @@ cp bgslibrary_gui ../../
 ```
 
 
-![BGSLibrary QT GUI](https://sites.google.com/site/andrewssobral/bgslibrary2_qt_gui_osx.png "BGSLibrary QT GUI")
+![BGSLibrary QT GUI](https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary2_qt_gui_osx.png "BGSLibrary QT GUI")
 
 ### (Video) Build & Execute BGSLibrary QT GUI on MacOSX using CMake
 
 <p align="center"><a href=https://youtu.be/vl0c-mXWQEo>https://youtu.be/vl0c-mXWQEo</a></p>
 <p align="center">
 <a href="https://youtu.be/vl0c-mXWQEo" target="_blank">
-<img src="https://sites.google.com/site/andrewssobral/bgslib_qtgui_macosx.png?width=600" border="0" />
+<img src="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslib_qtgui_macosx.png" width="600" border="0" />
 </a>
 </p>
 
