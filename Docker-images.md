@@ -41,5 +41,5 @@ Enjoy it! ;-)
 
 
 
-<p align="center"><img src="https://sites.google.com/site/andrewssobral/bgslibrary_opencv3_docker.png?width=640" border="0" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_opencv3_docker.png" width="640" border="0" /></p>
 
