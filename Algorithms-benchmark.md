@@ -1,2 +1,2 @@
 
-![](https://sites.google.com/site/andrewssobral/bgslibrary_benchmark.png "")
+![](https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_benchmark.png "")
