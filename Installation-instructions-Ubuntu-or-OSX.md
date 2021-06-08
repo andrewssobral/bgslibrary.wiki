@@ -5,7 +5,7 @@ git clone --recursive https://github.com/andrewssobral/bgslibrary.git
 
 cd build
 cmake ..
-make
+make -j $(nproc)
 
 ####### OPTIONAL #######
 make install
