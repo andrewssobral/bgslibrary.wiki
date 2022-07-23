@@ -1,3 +1,33 @@
+### 1. Dockerfiles
+The new docker files are available at https://github.com/andrewssobral/docker/tree/master/bgslibrary
+
+### 2. Docker images
+
+The docker images are available at https://hub.docker.com/r/andrewssobral/bgslibrary/
+
+### 3. Using pre-built docker images
+
+#### 3.1 - BGSLibrary + OpenCV 3.4.7 + Python Wrapper + QT Gui + Examples
+Dockerfile: https://github.com/andrewssobral/docker/blob/master/bgslibrary/opencv_3.4.7py38/Dockerfile
+```
+docker run -it --rm -v /tmp/.X11-unix:/tmp/.X11-unix -e DISPLAY=$DISPLAY andrewssobral/bgslibrary:opencv_3.4.7py38 bash
+```
+
+#### 3.2 - BGSLibrary + OpenCV 3.4.16 + Python Wrapper + QT Gui + Examples
+Dockerfile: https://github.com/andrewssobral/docker/blob/master/bgslibrary/opencv_3.4.16py38/Dockerfile
+```
+docker run -it --rm -v /tmp/.X11-unix:/tmp/.X11-unix -e DISPLAY=$DISPLAY andrewssobral/bgslibrary:opencv_3.4.16py38 bash
+```
+
+#### 3.3 - BGSLibrary + OpenCV 4.6.0 + Python Wrapper + QT Gui + Examples
+Dockerfile: https://github.com/andrewssobral/docker/blob/master/bgslibrary/opencv_4.6.0py38/Dockerfile
+```
+docker run -it --rm -v /tmp/.X11-unix:/tmp/.X11-unix -e DISPLAY=$DISPLAY andrewssobral/bgslibrary:opencv_4.6.0py38 bash
+```
+
+---
+## !!! Deprecated !!!
+
 ### Video tutorial
 
 [Compiling BGSLibrary with Python support on Docker (Windows)](https://www.youtube.com/watch?v=j8mLDykqwmQ)
