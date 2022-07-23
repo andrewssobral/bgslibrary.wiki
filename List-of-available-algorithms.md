@@ -1,6 +1,21 @@
 List of the algorithms available in BGSLibrary
 ----------------------------------------------
 
+* 3.0 <= OpenCV <= 3.4.7 only 42 algorithms are available
+
+AdaptiveBackgroundLearning, AdaptiveSelectiveBackgroundLearning, CodeBook, DPAdaptiveMedian, DPEigenbackground, DPGrimsonGMM, DPMean, DPPratiMediod, DPTexture, DPWrenGA, DPZivkovicAGMM, FrameDifference, FuzzyChoquetIntegral, FuzzySugenoIntegral, IndependentMultimodal, KDE, KNN, LBAdaptiveSOM, LBFuzzyAdaptiveSOM, LBFuzzyGaussian, LBMixtureOfGaussians, LBP_MRF, LBSimpleGaussian, LOBSTER, MixtureOfGaussianV2, MultiCue, MultiLayer, MyBGS, PAWCS, PixelBasedAdaptiveSegmenter, SigmaDelta, StaticFrameDifference, SuBSENSE, T2FGMM_UM, T2FGMM_UV, T2FMRF_UM, T2FMRF_UV, TwoPoints, ViBe, VuMeter, WeightedMovingMean, WeightedMovingVariance
+
+* 3.4.7 < OpenCV < 4.0 only 40 algorithms are available
+
+AdaptiveBackgroundLearning, AdaptiveSelectiveBackgroundLearning, CodeBook, DPAdaptiveMedian, DPEigenbackground, DPGrimsonGMM, DPMean, DPPratiMediod, DPTexture, DPWrenGA, DPZivkovicAGMM, FrameDifference, FuzzyChoquetIntegral, FuzzySugenoIntegral, IndependentMultimodal, KDE, KNN, LBAdaptiveSOM, LBFuzzyAdaptiveSOM, LBFuzzyGaussian, LBMixtureOfGaussians, LBSimpleGaussian, LOBSTER, MixtureOfGaussianV2, MultiCue, MyBGS, PAWCS, PixelBasedAdaptiveSegmenter, SigmaDelta, StaticFrameDifference, SuBSENSE, T2FGMM_UM, T2FGMM_UV, T2FMRF_UM, T2FMRF_UV, TwoPoints, ViBe, VuMeter, WeightedMovingMean, WeightedMovingVariance
+
+* OpenCV >= 4 only 17 algorithms are available
+
+AdaptiveBackgroundLearning, AdaptiveSelectiveBackgroundLearning, CodeBook, FrameDifference, KNN, LOBSTER, MixtureOfGaussianV2, MyBGS, PAWCS, PixelBasedAdaptiveSegmenter, SigmaDelta, StaticFrameDifference, SuBSENSE, TwoPoints, ViBe, WeightedMovingMean, WeightedMovingVariance
+
+Table with all algorithms implemented in BGSLibrary
+---------------------------------------------------
+
 |<sub>Type                       </sub>|<sub>Algorithm name <br/>(click to see the source code)                              </sub>|<sub>                   Author(s)                          </sub>|<sub> Contributor(s) </sub>|
 |--------------------------------------|-------------------------------------------------------|:--------------------------------------------------------------:|:-------------------------:|
 |<sub>**Basic:**                 </sub>|                                                       |                                                                |                           |
