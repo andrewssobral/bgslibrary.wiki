@@ -1,3 +1,6 @@
+* Version 3.1.0: 
+New release! Fixed issues with OpenCV > 3.4.7. Updated docker files.
+
 * Version 3.0.0: 
 New release! Changed software License from GPL-v3 to MIT. Big refactoring of the source code to be compatible with OpenCV 4.x. Improved Python installation. Fixed bugs, issues, ... 
 
