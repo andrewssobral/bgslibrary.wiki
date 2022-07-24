@@ -2,7 +2,7 @@
 
 ### Requirements
 * OpenCV 2.4.x, 3.4.x, 4.x
-* Visual Studio 2013, 2015, 2017
+* Visual Studio 2013, 2015, 2017 or newer
 * CMake 3.12 or higher
 
 ### Video tutorial
