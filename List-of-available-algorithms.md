@@ -9,9 +9,9 @@ AdaptiveBackgroundLearning, AdaptiveSelectiveBackgroundLearning, CodeBook, DPAda
 
 AdaptiveBackgroundLearning, AdaptiveSelectiveBackgroundLearning, CodeBook, DPAdaptiveMedian, DPEigenbackground, DPGrimsonGMM, DPMean, DPPratiMediod, DPTexture, DPWrenGA, DPZivkovicAGMM, FrameDifference, FuzzyChoquetIntegral, FuzzySugenoIntegral, IndependentMultimodal, KDE, KNN, LBAdaptiveSOM, LBFuzzyAdaptiveSOM, LBFuzzyGaussian, LBMixtureOfGaussians, LBSimpleGaussian, LOBSTER, MixtureOfGaussianV2, MultiCue, MyBGS, PAWCS, PixelBasedAdaptiveSegmenter, SigmaDelta, StaticFrameDifference, SuBSENSE, T2FGMM_UM, T2FGMM_UV, T2FMRF_UM, T2FMRF_UV, TwoPoints, ViBe, VuMeter, WeightedMovingMean, WeightedMovingVariance
 
-* OpenCV >= 4 only 17 algorithms are available
+* OpenCV >= 4 only 25 algorithms are available
 
-AdaptiveBackgroundLearning, AdaptiveSelectiveBackgroundLearning, CodeBook, FrameDifference, KNN, LOBSTER, MixtureOfGaussianV2, MyBGS, PAWCS, PixelBasedAdaptiveSegmenter, SigmaDelta, StaticFrameDifference, SuBSENSE, TwoPoints, ViBe, WeightedMovingMean, WeightedMovingVariance
+AdaptiveBackgroundLearning, AdaptiveSelectiveBackgroundLearning, CodeBook, FrameDifference, FuzzyChoquetIntegral, FuzzySugenoIntegral, IndependentMultimodal, KDE, KNN, LBAdaptiveSOM, LBFuzzyAdaptiveSOM, LBFuzzyGaussian, LBSimpleGaussian, LOBSTER, MixtureOfGaussianV2, PAWCS, PixelBasedAdaptiveSegmenter, SigmaDelta, StaticFrameDifference, SuBSENSE, TwoPoints, ViBe, VuMeter, WeightedMovingMean, WeightedMovingVariance
 
 Table with all algorithms implemented in BGSLibrary
 ---------------------------------------------------
