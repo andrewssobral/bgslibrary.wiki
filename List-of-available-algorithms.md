@@ -3,11 +3,11 @@ List of the algorithms available in BGSLibrary
 
 * 3.0 <= OpenCV <= 3.4.7 only 42 algorithms are available
 
-AdaptiveBackgroundLearning, AdaptiveSelectiveBackgroundLearning, CodeBook, DPAdaptiveMedian, DPEigenbackground, DPGrimsonGMM, DPMean, DPPratiMediod, DPTexture, DPWrenGA, DPZivkovicAGMM, FrameDifference, FuzzyChoquetIntegral, FuzzySugenoIntegral, IndependentMultimodal, KDE, KNN, LBAdaptiveSOM, LBFuzzyAdaptiveSOM, LBFuzzyGaussian, LBMixtureOfGaussians, LBP_MRF, LBSimpleGaussian, LOBSTER, MixtureOfGaussianV2, MultiCue, MultiLayer, MyBGS, PAWCS, PixelBasedAdaptiveSegmenter, SigmaDelta, StaticFrameDifference, SuBSENSE, T2FGMM_UM, T2FGMM_UV, T2FMRF_UM, T2FMRF_UV, TwoPoints, ViBe, VuMeter, WeightedMovingMean, WeightedMovingVariance
+AdaptiveBackgroundLearning, AdaptiveSelectiveBackgroundLearning, CodeBook, DPAdaptiveMedian, DPEigenbackground, DPGrimsonGMM, DPMean, DPPratiMediod, DPTexture, DPWrenGA, DPZivkovicAGMM, FrameDifference, FuzzyChoquetIntegral, FuzzySugenoIntegral, IndependentMultimodal, KDE, KNN, LBAdaptiveSOM, LBFuzzyAdaptiveSOM, LBFuzzyGaussian, LBMixtureOfGaussians, LBP_MRF, LBSimpleGaussian, LOBSTER, MixtureOfGaussianV2, MultiCue, MultiLayer, PAWCS, PixelBasedAdaptiveSegmenter, SigmaDelta, StaticFrameDifference, SuBSENSE, T2FGMM_UM, T2FGMM_UV, T2FMRF_UM, T2FMRF_UV, TwoPoints, ViBe, VuMeter, WeightedMovingMean, WeightedMovingVariance
 
 * 3.4.7 < OpenCV < 4.0 only 40 algorithms are available
 
-AdaptiveBackgroundLearning, AdaptiveSelectiveBackgroundLearning, CodeBook, DPAdaptiveMedian, DPEigenbackground, DPGrimsonGMM, DPMean, DPPratiMediod, DPTexture, DPWrenGA, DPZivkovicAGMM, FrameDifference, FuzzyChoquetIntegral, FuzzySugenoIntegral, IndependentMultimodal, KDE, KNN, LBAdaptiveSOM, LBFuzzyAdaptiveSOM, LBFuzzyGaussian, LBMixtureOfGaussians, LBSimpleGaussian, LOBSTER, MixtureOfGaussianV2, MultiCue, MyBGS, PAWCS, PixelBasedAdaptiveSegmenter, SigmaDelta, StaticFrameDifference, SuBSENSE, T2FGMM_UM, T2FGMM_UV, T2FMRF_UM, T2FMRF_UV, TwoPoints, ViBe, VuMeter, WeightedMovingMean, WeightedMovingVariance
+AdaptiveBackgroundLearning, AdaptiveSelectiveBackgroundLearning, CodeBook, DPAdaptiveMedian, DPEigenbackground, DPGrimsonGMM, DPMean, DPPratiMediod, DPTexture, DPWrenGA, DPZivkovicAGMM, FrameDifference, FuzzyChoquetIntegral, FuzzySugenoIntegral, IndependentMultimodal, KDE, KNN, LBAdaptiveSOM, LBFuzzyAdaptiveSOM, LBFuzzyGaussian, LBMixtureOfGaussians, LBSimpleGaussian, LOBSTER, MixtureOfGaussianV2, MultiCue, PAWCS, PixelBasedAdaptiveSegmenter, SigmaDelta, StaticFrameDifference, SuBSENSE, T2FGMM_UM, T2FGMM_UV, T2FMRF_UM, T2FMRF_UV, TwoPoints, ViBe, VuMeter, WeightedMovingMean, WeightedMovingVariance
 
 * OpenCV >= 4 only 25 algorithms are available
 
