@@ -11,9 +11,6 @@ make -j $(nproc)
 make install
 LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib
 export LD_LIBRARY_PATH
-# for debug: echo $LD_LIBRARY_PATH
-# Next, copy the <<config>> folder from bgslibrary repository to your working space.
-# Now you can run bgslibrary by: bgs -i video.avi
 ########################
 
 cd ..
