@@ -35,3 +35,14 @@ chmod +x *.sh
 <img src="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslib_macosx.png" width="600" border="0" />
 </a>
 </p>
+
+
+### Uninstall
+To uninstall the BGSlibrary, follow these steps:
+```
+$ cd bgslibrary/build
+$ cat install_manifest.txt | xargs echo rm | sh
+$ rm -rf /usr/local/include/bgslibrary
+$ rm -rf /usr/local/lib/cmake/BGSLibrary
+```
+
