@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_ubuntu.png" border="0" /></p>
+
 ### Step-by-step Instructions
 
 ```
@@ -9,19 +11,22 @@ make -j $(nproc)
 
 ####### OPTIONAL #######
 make install
-LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib
-export LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib
 ########################
 
 cd ..
 chmod +x *.sh
 ./run_video.sh
 ./run_camera.sh
-./run_demo.sh
-./run_demo2.sh
 ```
 
-<p align="center"><img src="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_ubuntu.png" border="0" /></p>
+* Try some examples
+
+* * https://github.com/andrewssobral/bgslibrary/tree/master/examples
+
+* * https://github.com/andrewssobral/bgslibrary-examples
+
+
 
 
 ### (Video) Build & Execute BGSLibrary on MacOSX using CMake
