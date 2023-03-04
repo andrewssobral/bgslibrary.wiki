@@ -11,6 +11,9 @@
 
 _Note that you may need to fix some paths related to your environment!_
 ```
+git clone --recursive https://github.com/andrewssobral/bgslibrary.git
+cd bgslibrary
+
 call "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvars64.bat"
 
 set OpenCV_DIR=C:\OpenCV\opencv-3.4.7\build
