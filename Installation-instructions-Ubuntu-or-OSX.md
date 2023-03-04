@@ -3,7 +3,7 @@
 ```
 git clone --recursive https://github.com/andrewssobral/bgslibrary.git
 
-cd build
+cd bgslibrary/build
 cmake ..
 make -j $(nproc)
 
