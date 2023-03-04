@@ -12,6 +12,9 @@ make -j $(nproc)
 ####### OPTIONAL #######
 make install
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib
+
+# The BGSlibrary is typically installed in the following directories by default: 
+# `/usr/local/lib/` for the library files and `/usr/local/include/bgslibrary` for the include files.
 ########################
 
 cd ..
