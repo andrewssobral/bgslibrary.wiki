@@ -1,6 +1,6 @@
 ## Installation using PyPI repository
 
-[![Downloads](https://static.pepy.tech/badge/pybgs)](https://pepy.tech/project/pybgs)
+[![Downloads](https://static.pepy.tech/badge/pybgs)](https://pepy.tech/project/pybgs) [![Downloads](https://static.pepy.tech/badge/pybgs/month)](https://pepy.tech/project/pybgs) [![Downloads](https://static.pepy.tech/badge/pybgs/week)](https://pepy.tech/project/pybgs)
 
 * Official PyPI package:
 https://pypi.org/project/pybgs/
