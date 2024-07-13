@@ -1,3 +1,6 @@
+* Version 3.2.0:
+Fixed important memory leaks on VuMeter, T2F*, MultiCue, MultiLayer, LB*, Fuzzy-based, and DP* algorithms.
+ 
 * Version 3.1.0: 
 New release! Fixed issues with OpenCV > 3.4.7. Updated docker files.
 
