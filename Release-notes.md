@@ -1,3 +1,23 @@
+* Version 3.3.0:
+```
+## What's Changed
+* gui: add zero-padding to numbers when saving frames by @Hyask in https://github.com/andrewssobral/bgslibrary/pull/217
+* Library renaming fork by @KhanMechAI in https://github.com/andrewssobral/bgslibrary/pull/219
+* Update README.md by @PierreMarieCurie in https://github.com/andrewssobral/bgslibrary/pull/230
+* [Updated pybind11 to v2.11](https://github.com/andrewssobral/bgslibrary/commit/23bbd81184ed8165b70ff37aef140e358b6b06ca)
+* [Enabled new algorithms in the python module.](https://github.com/andrewssobral/bgslibrary/commit/ad6700199e3ef13d6f28cf4f4515117e3bbae47e)
+* [Enabled 10 new algorithms on the QT user interface for OpenCV 4.x](https://github.com/andrewssobral/bgslibrary/commit/0616c0c691e9ebd33c89bf86481f4e81e516fc43)
+* Enabled 10 algorithms compatible with OpenCV 4.x (https://github.com/andrewssobral/bgslibrary/commit/55f5c752327432922188920cb83bc596257c941e) (https://github.com/andrewssobral/bgslibrary/commit/0a41ac999f72b9450e3c62513d2981fa0ef3e7e7) (https://github.com/andrewssobral/bgslibrary/commit/d21861bbc7888f7988779bcb612e47f532957fcc) 
+* [Fixed PBAS in relation to](https://github.com/andrewssobral/bgslibrary/commit/0b2462bf7cb99740e256137cb900ef753f23ea52) https://github.com/andrewssobral/bgslibrary/issues/218
+
+## New Contributors
+* @Hyask made their first contribution in https://github.com/andrewssobral/bgslibrary/pull/217
+* @KhanMechAI made their first contribution in https://github.com/andrewssobral/bgslibrary/pull/219
+* @PierreMarieCurie made their first contribution in https://github.com/andrewssobral/bgslibrary/pull/230
+
+**Full Changelog**: https://github.com/andrewssobral/bgslibrary/compare/v3.2.0...v3.3.0
+```
+
 * Version 3.2.0:
 Fixed important memory leaks on VuMeter, T2F*, MultiCue, MultiLayer, LB*, Fuzzy-based, and DP* algorithms.
  
